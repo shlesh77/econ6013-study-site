@@ -249,7 +249,7 @@ PAGE_FOOT = """
 <footer class="site-footer">
   <div class="wrap">
     <p><a href="{root}index.html">Back to course home</a> &middot; <a href="{root}index.html#topics">Back to topic list</a></p>
-    <p class="small">Built from ECON 6013 (Fall 2026, Dr. Minhae Kim) course files. Study aid only; the lecture notes, exams and problem sets are the official sources.</p>
+    <p class="small">Built from ECON 6013 (Fall 2026) course files. Study aid only; the lecture notes, exams and problem sets are the official sources.</p>
   </div>
 </footer>
 </body>
