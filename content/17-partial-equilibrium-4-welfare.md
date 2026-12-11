@@ -90,6 +90,19 @@ Consider a perfectly competitive industry with free entry and exit. All firms ha
 **(d)** Consumer surplus is $CS_0 = \tfrac{1}{2}(100 - 20)(80) = 3200$ and $CS_1 = \tfrac{1}{2}(100 - 30)(70) = 2450$. So $\Delta CS = -750$. Tax revenue is $T = tQ_1 = 10 \cdot 70 = 700$. The consumer-surplus loss, 750, is larger than revenue, 700, by 50. The difference is the deadweight loss from the lower quantity.
 :::
 
+:::mid | Midterm 2 (Version A), Problem 4: Bonus (20 points, 5 points per part, no partial credit)
+(a) Write the elasticity of substitution for $y = (3x_1^{\rho} + 2x_2^{\rho})^{1/\rho}$, $\rho < 1$, $\rho \neq 0$.
+(b) For a normal good, which demand curve is steeper with price on the vertical axis? For a price decrease, does the consumer-surplus increase overestimate or underestimate the absolute compensating variation?
+(c) Complete Hotelling's lemma: $x_i(p, w) = \,?$
+(d) Write the relationship between the Lerner index and the price elasticity of market demand for a monopolist.
+
+---solution---
+(a) $\sigma = \dfrac{1}{1 - \rho}$. The positive weights 3 and 2 do not change the elasticity.
+(b) Hicksian demand is steeper. For a price decrease, the consumer-surplus increase **overestimates** the absolute compensating variation.
+(c) $x_i(p, w) = -\dfrac{\partial \pi(p, w)}{\partial w_i}$.
+(d) $L = \dfrac{p - MC}{p} = -\dfrac{1}{\varepsilon} = \dfrac{1}{|\varepsilon|}$, where $\varepsilon < 0$ is the price elasticity of market demand at the optimum.
+:::
+
 ## 8. Assignment / problem-set practice
 
 Complete exactly three of the four problems. Each problem is worth 20 points.

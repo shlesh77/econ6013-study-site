@@ -280,13 +280,15 @@ def build_topic(t, prev_t, next_t):
     parts.append(f'<nav class="crumbs" aria-label="Breadcrumb"><a href="{root}index.html">Home</a> &rsaquo; <a href="{root}index.html#topics">Topics</a> &rsaquo; <span>{html.escape(t["group"])}</span></nav>')
     parts.append(f'<p class="kicker">{html.escape(t["group"])} &middot; {html.escape(t.get("lecture", ""))}</p>')
     parts.append(f'<h1>{html.escape(t["title"])}</h1>')
-    if t.get("sources"):
-        parts.append(f'<p class="source-note"><strong>Source note:</strong> {fmt_inline(t["sources"])}</p>')
+    if t.get("summary"):
+        parts.append(f'<p class="in-short"><strong>In short:</strong> {html.escape(t["summary"])}</p>')
     if toc:
         parts.append('<nav class="on-page" aria-label="On this page"><p><strong>On this page</strong></p><ul>')
         parts += [f'<li><a href="#{sid}">{html.escape(stext)}</a></li>' for sid, stext in toc]
         parts.append("</ul></nav>")
     parts.append(body_html)
+    if t.get("sources"):
+        parts.append(f'<details class="sources"><summary>Sources for this page</summary><p>{fmt_inline(t["sources"])}</p></details>')
     parts.append('<nav class="pager" aria-label="Previous and next topic">')
     if prev_t:
         parts.append(f'<a class="prev" href="{prev_t["slug"]}.html"><span class="small">&larr; Previous</span><br>{html.escape(prev_t["title"])}</a>')

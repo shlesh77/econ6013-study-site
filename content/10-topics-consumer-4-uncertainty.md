@@ -3,7 +3,7 @@ title: Topics in consumer theory 4: Risk aversion, certainty equivalents and ins
 slug: 10-topics-consumer-4-uncertainty
 group: Topics in consumer theory
 order: 10
-lecture: Lecture 10 (slides and handout); Jehle and Reny Ch. 2.4
+lecture: Lecture 10 (slides)
 summary: Uniqueness of the VNM utility function, risk aversion and concavity, certainty equivalents and risk premia, the Arrow-Pratt measure, CARA and DARA, and full insurance at fair odds.
 sources: Lecture 10 slides (Econ 6013 AU26). Worksheet 5 (Problems 1 and 2, solution file) and Midterm 1, Problem 3 (60 points, with solutions) are placed here. Two slide examples with no written answers in the file (certainty equivalent with ln, and the Cobb-Douglas utility check) have generated solutions.
 ---

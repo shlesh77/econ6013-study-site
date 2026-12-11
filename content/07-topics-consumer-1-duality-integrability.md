@@ -3,7 +3,7 @@ title: Topics in consumer theory 1: Duality and integrability
 slug: 07-topics-consumer-1-duality-integrability
 group: Topics in consumer theory
 order: 7
-lecture: Lecture 07 (slides and handout); Jehle and Reny Ch. 2.1 to 2.2
+lecture: Lecture 07 (slides)
 summary: Going backwards from an expenditure function to a utility function, the link between direct and indirect utility, and the integrability theorem that says which demand systems come from utility maximization.
 sources: Lecture 07 slides (Econ 6013 AU26). The lecture slides give the proofs as sketches, and the handout is a fill-in version without answers. No worksheet, midterm or problem-set item in the provided files targets this lecture directly. The examples are from the slides and their derivations are written out here.
 ---

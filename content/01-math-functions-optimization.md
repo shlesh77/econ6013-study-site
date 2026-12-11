@@ -3,9 +3,9 @@ title: Math tools 1: Functions, derivatives, optimization
 slug: 01-math-functions-optimization
 group: Mathematical tools
 order: 1
-lecture: Lecture 01 (slides and handout)
+lecture: Lecture 01 (slides)
 summary: Functions, level sets, homogeneity, Euler's theorem, derivatives and Hessians, and the Lagrange and Kuhn-Tucker conditions.
-sources: Lecture 01 slides and handout (Econ 6013 AU26). Theorem numbers (A1.19, A2.1 to A2.20) follow the course slides. No worksheet, midterm or problem-set item targets this lecture directly; the Lagrange and Kuhn-Tucker method is used in the consumer-theory pages (for example Midterm 1, Problem 1).
+sources: Lecture 01 slides (Econ 6013 AU26). Theorem numbers (A1.19, A2.1 to A2.20) follow the course slides. No worksheet, midterm or problem-set item targets this lecture directly; the Lagrange and Kuhn-Tucker method is used in the consumer-theory pages (for example Midterm 1, Problem 1).
 ---
 
 ## 1. Simple explanation

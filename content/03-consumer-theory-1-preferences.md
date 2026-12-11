@@ -3,9 +3,9 @@ title: Consumer theory 1: Preferences and utility
 slug: 03-consumer-theory-1-preferences
 group: Consumer theory
 order: 3
-lecture: Lecture 03 (slides and handout); Jehle and Reny Ch. 1.1 to 1.2
+lecture: Lecture 03 (slides)
 summary: The four building blocks of choice, the axioms of rational preferences, and when a utility function exists and is unique up to monotonic transforms.
-sources: Lecture 03 slides and handout (Econ 6013 AU26), with Chapter 1.1 to 1.2 of Jehle and Reny as the reading. Problem Set 1, Problem 2 (solution file) and the slide practice problem are placed here. Problem Set 1, Problem 2 is worked from the provided solution file.
+sources: Lecture 03 slides (Econ 6013 AU26). Problem Set 1, Problem 2 (solution file) and the slide practice problem are placed here. Problem Set 1, Problem 2 is worked from the provided solution file.
 ---
 
 ## 1. Simple explanation

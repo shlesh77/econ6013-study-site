@@ -3,7 +3,7 @@ title: Theory of the firm 2: Cost minimization, cost functions and duality
 slug: 12-theory-of-firm-2-cost
 group: Theory of the firm
 order: 12
-lecture: Lecture 12 (slides and handout); Jehle and Reny Ch. 3.3 to 3.5
+lecture: Lecture 12 (slides)
 summary: Cost minimization, the cost function and its properties, Shephard's lemma, conditional input demands, homothetic technologies, short-run and long-run cost, and recovering technology from cost.
 sources: Lecture 12 slides "Theory of the Firm 2" (Econ 6013 AU26, October 8, 2026). Concept checks on the slides have generated solutions. Problem Set 3 Problems 2 and 3 (with their provided solutions) are placed on the Theory of the firm 3 page.
 ---

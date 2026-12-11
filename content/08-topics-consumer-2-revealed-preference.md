@@ -3,7 +3,7 @@ title: Topics in consumer theory 2: Revealed preference
 slug: 08-topics-consumer-2-revealed-preference
 group: Topics in consumer theory
 order: 8
-lecture: Lecture 08 (slides and handout); Jehle and Reny Ch. 2.3
+lecture: Lecture 08 (slides)
 summary: Revealed preference from observed choices, WARP, SARP and GARP, and Afriat's theorem, which links finite choice data to utility maximization.
 sources: Lecture 08 slides (Econ 6013 AU26). Worksheet 4 (Problems 1 to 3, solution file) and Midterm 1, Problem 2 (30 points, with solutions) are placed here. Worksheet 4, Problem 1 has no written solution in the file, so its answer is generated and marked. The intransitive-cycle example from the slides has a generated solution.
 ---

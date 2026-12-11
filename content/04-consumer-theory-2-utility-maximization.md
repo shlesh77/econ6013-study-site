@@ -3,9 +3,9 @@ title: Consumer theory 2: Utility maximization and Marshallian demand
 slug: 04-consumer-theory-2-utility-maximization
 group: Consumer theory
 order: 4
-lecture: Lecture 04 (slides and handout); Jehle and Reny Ch. 1.3 to 1.4
+lecture: Lecture 04 (slides)
 summary: The budget set, existence and uniqueness of the best affordable bundle, the Lagrangian first-order conditions, Marshallian demand, and the indirect utility function with Roy's identity.
-sources: Lecture 04 slides and handout (Econ 6013 AU26). Worksheet 2, Problem 1 (parts a to c) and Problem Set 1, Problems 1 and 4 (solution file) are placed here. Midterm 1, Problem 1 (Hicksian demands and expenditure) is on the Consumer theory 3 page. The slide practice problem has a generated solution.
+sources: Lecture 04 slides (Econ 6013 AU26). Worksheet 2, Problem 1 (parts a to c) and Problem Set 1, Problems 1 and 4 (solution file) are placed here. Midterm 1, Problem 1 (Hicksian demands and expenditure) is on the Consumer theory 3 page. The slide practice problem has a generated solution.
 ---
 
 ## 1. Simple explanation

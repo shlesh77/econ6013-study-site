@@ -39,8 +39,12 @@ Suppose $u_i$ is strictly increasing and consumer $i$'s demand at prices $p \ge 
 In words, a bundle that is strictly better than the optimal bundle must cost more.
 :::
 
-:::theorem | Core property
-Under the conditions of Theorem 5.6, every Walrasian equilibrium allocation lies in the core. No group of consumers can form a coalition, using only its own endowments, and make all its members better off.
+:::theorem | Theorem 5.6 (core and competitive equilibria)
+If each consumer's utility $u_i$ is strictly increasing on $\mathbb{R}^n_+$, then every Walrasian equilibrium allocation is in the core, $W(e) \subseteq C(e)$. No coalition can make all its members weakly better off, with at least one strictly better off, using only its own endowments. Such a reallocation would violate the coalition's aggregate budget.
+:::
+
+:::theorem | Definition 5.7 (the set of WEAs)
+$W(e)$ is the set of Walrasian equilibrium allocations for endowments $e$. It can contain more than one allocation, and every allocation in it is feasible.
 :::
 
 ## 4. Assumptions
@@ -91,5 +95,5 @@ Problem Set 5 (all four problems, with provided solutions) is placed on the [Gen
 - **Walrasian equilibrium in the box:** $MRS^1 = MRS^2 = p_1/p_2$, with demands adding up to the endowment.
 - **WEA:** feasible, and each consumer gets its best affordable bundle.
 - **Lemma 5.2:** a strictly better bundle must cost more than the optimal one.
-- **Core:** WEAs are in the core under the theorem's conditions.
+- **Core:** if utilities are strictly increasing, every WEA is in the core (Theorem 5.6).
 - **Common mistake:** writing the market-clearing condition with the wrong price. Check which price multiplies which demand.

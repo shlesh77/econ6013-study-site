@@ -3,7 +3,7 @@ title: Topics in consumer theory 3: Choice under uncertainty and expected utilit
 slug: 09-topics-consumer-3-expected-utility
 group: Topics in consumer theory
 order: 9
-lecture: Lecture 09 (slides and handout); Jehle and Reny Ch. 2.4
+lecture: Lecture 09 (slides)
 summary: Gambles, compound gambles, the axioms G1 to G6 on preferences over gambles, the expected utility property, and how a von Neumann-Morgenstern utility function is constructed.
 sources: Lecture 09 slides (Econ 6013 AU26). No worksheet, midterm or problem-set item in the provided files is labeled as Lecture 09 material; the uncertainty items are on the next two pages. The concept checks use the slide answers where given and generated solutions where not.
 ---

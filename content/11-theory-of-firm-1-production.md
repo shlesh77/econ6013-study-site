@@ -3,7 +3,7 @@ title: Theory of the firm 1: Production technology, substitution and returns to 
 slug: 11-theory-of-firm-1-production
 group: Theory of the firm
 order: 11
-lecture: Lecture 11 (slides and handout); Jehle and Reny Ch. 3.1 to 3.2
+lecture: Lecture 11 (slides)
 summary: Production functions, marginal products and the MRTS, separability, the elasticity of substitution and the CES form, homogeneous functions, and returns to scale.
 sources: Lecture 11 slides (Econ 6013 AU26). Worksheet 6 (Problem 1, CES) and Worksheet 7 (the consumer and producer comparison table, and Problem 2) are placed here. The concept checks in the slides have generated solutions.
 ---

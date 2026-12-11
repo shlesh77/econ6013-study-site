@@ -3,9 +3,9 @@ title: Math tools 2: Topology, convexity and fixed points
 slug: 02-math-topology-convexity-fixed-points
 group: Mathematical tools
 order: 2
-lecture: Lecture 02 (slides and handout)
+lecture: Lecture 02 (slides)
 summary: Open, closed, bounded and compact sets, continuity and the Weierstrass theorem, convex and concave functions, the Hessian test, and Brouwer's fixed-point theorem.
-sources: Lecture 02 slides and handout (Econ 6013 AU26). Worksheet 1 (solutions file) is the only practice set for this lecture. Its problem statements are partly missing in the provided solution file, so Problem 3 is marked for review below.
+sources: Lecture 02 slides (Econ 6013 AU26). Worksheet 1 (solutions file) is the only practice set for this lecture. Its problem statements are partly missing in the provided solution file, so Problem 3 is marked for review below.
 ---
 
 ## 1. Simple explanation

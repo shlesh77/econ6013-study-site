@@ -5,7 +5,7 @@ group: General equilibrium
 order: 19
 lecture: Lecture 19 (slides, November 12, 2026)
 summary: Aggregate excess demand and its properties (continuity, homogeneity, Walras' law), the implication that one market clears when the others do, and the definition of a Walrasian equilibrium.
-sources: Lecture 19 slides "General Equilibrium 2" (Econ 6013 AU26). Lecture 19 handout is a fill-in version and is not used as the teaching source. Assumption 5.1 and the existence result cited in later slides (Theorem 5.5) are not reproduced in full here. The concept check has a generated solution.
+sources: Lecture 19 slides "General Equilibrium 2" (Econ 6013 AU26). Lecture 19 handout is a fill-in version and is not used as the teaching source. The concept check has a generated solution.
 ---
 
 ## 1. Simple explanation
@@ -35,14 +35,22 @@ If each consumer's utility satisfies Assumption 5.1, then for all $p \gg 0$:
 In a two-good economy with $p \gg 0$, $p_1 z_1(p) = -p_2 z_2(p)$. If $z_1 > 0$ then $z_2 < 0$, so excess demand in one market is offset by excess supply in the other. If $z_1 = 0$ then $z_2 = 0$. More generally, if $n - 1$ markets clear, the remaining market must also clear.
 :::
 
+:::theorem | Theorem 5.4 (utility conditions imply the properties)
+If each consumer's utility satisfies Assumption 5.1 and $\sum_i e^i \gg 0$, aggregate excess demand satisfies conditions 1 to 3 of Theorem 5.3 (continuity, homogeneity and Walras' law).
+:::
+
+:::theorem | Theorem 5.5 (existence of a Walrasian equilibrium)
+If each consumer's utility satisfies Assumption 5.1 and $\sum_i e^i \gg 0$, there is at least one price vector $p^* \gg 0$ with $z(p^*) = 0$. Theorem 5.4 checks the conditions of Theorem 5.3, which guarantees existence.
+:::
+
 :::theorem | Definition 5.5 (Walrasian equilibrium)
 A price vector $p^* \in \mathbb{R}^n_{++}$ is a Walrasian equilibrium if $z(p^*) = 0$. All markets clear simultaneously, and each consumer's demand is optimal at $p^*$ given its income $p^* \cdot e^i$.
 :::
 
 ## 4. Assumptions
 
-:::assumption | Assumption 5.1 (consumer preferences)
-Each consumer's utility satisfies the conditions in the slides, which are used to make each demand well defined and continuous in prices. The exact statement is not reproduced on this page. The proofs above use strongly increasing utility, which makes each consumer exhaust the budget.
+:::assumption | Assumption 5.1 (consumer utility)
+Each consumer's utility $u_i$ is continuous, strongly increasing, and strictly quasiconcave on $\mathbb{R}^n_+$. Strong monotonicity makes each consumer exhaust its budget, which is what gives Walras' law.
 :::
 
 :::assumption | Strictly positive prices

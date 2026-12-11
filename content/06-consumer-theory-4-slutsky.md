@@ -3,9 +3,9 @@ title: Consumer theory 4: Slutsky equation, the law of demand and elasticities
 slug: 06-consumer-theory-4-slutsky
 group: Consumer theory
 order: 6
-lecture: Lecture 06 (slides and handout); Jehle and Reny Ch. 1.5
+lecture: Lecture 06 (slides)
 summary: Real income, the substitution and income effects, the Slutsky equation, the law of demand, symmetry and negative semidefiniteness of the Slutsky matrix, and the aggregation rules for elasticities.
-sources: Lecture 06 slides and handout (Econ 6013 AU26). Midterm 1, Problem 4 (bonus, fill-in theorem statements) and Worksheet 3 (Roy's identity, Shephard's lemma, demand restrictions, and a Slutsky computation) are placed here. The slide practice problem has a generated solution.
+sources: Lecture 06 slides (Econ 6013 AU26). Midterm 1, Problem 4 (bonus, fill-in theorem statements) and Worksheet 3 (Roy's identity, Shephard's lemma, demand restrictions, and a Slutsky computation) are placed here. The slide practice problem has a generated solution.
 ---
 
 ## 1. Simple explanation

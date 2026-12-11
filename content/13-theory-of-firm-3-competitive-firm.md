@@ -3,7 +3,7 @@ title: Theory of the firm 3: The competitive firm, profit function and shutdown
 slug: 13-theory-of-firm-3-competitive-firm
 group: Theory of the firm
 order: 13
-lecture: Lecture 13 (slides); Jehle and Reny Ch. 3.5 and 3.6
+lecture: Lecture 13 (slides)
 summary: Profit maximization for a competitive firm, the profit function and Hotelling's lemma, short-run profit and the shutdown condition. Problem Set 3 (all four problems, with the provided solutions) is placed here.
 sources: Lecture 13 slides "Theory of the Firm 3" (Econ 6013 AU26, October 13, 2026). Problem Set 3 (due October 15, 2026; complete exactly three of four problems; Problems 1 to 4 with the provided solution file). Concept checks have generated solutions.
 ---

@@ -3,9 +3,9 @@ title: Consumer theory 3: Expenditure minimization and duality
 slug: 05-consumer-theory-3-expenditure
 group: Consumer theory
 order: 5
-lecture: Lecture 05 (slides and handout); Jehle and Reny Ch. 1.4
+lecture: Lecture 05 (slides)
 summary: The expenditure function, Hicksian demand, Shephard's lemma, the link between indirect utility and expenditure, and the duality between Marshallian and Hicksian demand.
-sources: Lecture 05 slides and handout (Econ 6013 AU26). Midterm 1, Problem 1 (full) and Worksheet 2, Problem 2 (properties table) and Problem 1(d) are placed here. Problem Set 1, Problem 3 (Cobb-Douglas duality) is placed here. The slide practice problem has a generated solution.
+sources: Lecture 05 slides (Econ 6013 AU26). Midterm 1, Problem 1 (full) and Worksheet 2, Problem 2 (properties table) and Problem 1(d) are placed here. Problem Set 1, Problem 3 (Cobb-Douglas duality) is placed here. The slide practice problem has a generated solution.
 ---
 
 ## 1. Simple explanation

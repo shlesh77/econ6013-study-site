@@ -110,6 +110,19 @@ Consider a Cournot duopoly with inverse demand $p(Q) = 150 - 2Q$, where $Q = q_1
 **(d)** With $c_1 = c_2 = 30$, the symmetric solution is $q_1^* = q_2^* = 20$, $Q^* = 40$, $p^* = 70$, and $\pi_1^* = \pi_2^* = (70 - 30)(20) = 800$. Total output rises from 35 to 40. Firm 2 expands from 10 to 20, firm 1 contracts from 25 to 20, and the net change is positive.
 :::
 
+:::mid | Midterm 2 (Version B), Problem 1: Cournot duopoly with inverse demand 180 - 2Q (60 points)
+Same setup as Version A, with $p(Q) = 180 - 2Q$, $c_1 = 30$, $c_2 = 60$, and no fixed costs. Derive best responses, find the equilibrium, explain which firm produces more, and find the new equilibrium when $c_2$ falls to 30.
+
+---solution---
+**(a)** Interior best responses are $BR_i(q_j) = \max\{0, (180 - c_i - 2q_j)/4\}$, so $BR_1(q_2) = \max\{0, 37.5 - 0.5 q_2\}$ and $BR_2(q_1) = \max\{0, 30 - 0.5 q_1\}$.
+
+**(b)** Solving $4q_1 + 2q_2 = 150$ and $2q_1 + 4q_2 = 120$ gives $q_1^* = 30$, $q_2^* = 15$, $Q^* = 45$, $p^* = 90$. Profits are $\pi_1^* = 1800$ and $\pi_2^* = 450$.
+
+**(c)** $q_1^* - q_2^* = (c_2 - c_1)/2 = 15$. Firm 1 has lower cost, so it produces more and earns more ($\pi_i = 2 (q_i)^2$ at an interior optimum).
+
+**(d)** With $c_2 = 30$: $q_1^* = q_2^* = 25$, $Q^* = 50$, $p^* = 80$, and $\pi_1^* = \pi_2^* = 1250$. Total output rises from 45 to 50.
+:::
+
 ## 8. Assignment / problem-set practice
 
 Problem Set 4 Problem 4 is a Cournot duopoly with asymmetric costs ($c_1 = 20$, $c_2 = 40$, then $c_2 = 20$) and a Bertrand comparison. It is on the [Partial equilibrium 4](17-partial-equilibrium-4-welfare.html) page with the rest of Problem Set 4.
