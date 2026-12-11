@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consumer theory 1: Preferences and utility | ECON 6013 Study Guide</title>
+<meta name="description" content="The four building blocks of choice, the axioms of rational preferences, and when a utility function exists and is unique up to monotonic transforms.">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  chtml: { scale: 1, displayAlign: "left", displayIndent: "0" },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script defer src="../assets/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">ECON 6013 Study Guide</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#topics">All topics</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap topic"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="../index.html#topics">Topics</a> &rsaquo; <span>Consumer theory</span></nav><p class="kicker">Consumer theory &middot; Lecture 03 (slides and handout); Jehle and Reny Ch. 1.1 to 1.2</p><h1>Consumer theory 1: Preferences and utility</h1><p class="source-note"><strong>Source note:</strong> Lecture 03 slides and handout (Econ 6013 AU26), with Chapter 1.1 to 1.2 of Jehle and Reny as the reading. Problem Set 1, Problem 2 (solution file) and the slide practice problem are placed here. Problem Set 1, Problem 2 is worked from the provided solution file.</p><nav class="on-page" aria-label="On this page"><p><strong>On this page</strong></p><ul><li><a href="#1-simple-explanation">1. Simple explanation</a></li><li><a href="#2-why-it-matters">2. Why it matters</a></li><li><a href="#3-theorem-or-key-result">3. Theorem or key result</a></li><li><a href="#4-assumptions">4. Assumptions</a></li><li><a href="#5-example">5. Example</a></li><li><a href="#8-assignment-problem-set-practice">8. Assignment / problem-set practice</a></li><li><a href="#9-quick-review">9. Quick review</a></li></ul></nav><h2 id="1-simple-explanation">1. Simple explanation</h2>
+<p>A consumer must choose one bundle of goods. Economists do not measure happiness directly. Instead they model <strong>choices</strong>, and they start from a small set of rules about how a rational person compares bundles.</p>
+<p>A <strong>consumption bundle</strong> is a list $x = (x_1, \dots, x_n)$ where $x_i \ge 0$ is the number of units of good $i$. For two goods, $(3, 2)$ means 3 units of Good 1 and 2 units of Good 2.</p>
+<p>Three sets describe what the consumer can do:</p>
+<ul><li>The <strong>consumption set</strong> $X$: all bundles the consumer can conceive of. Usually $X = \mathbb{R}^n_+$.</li><li>The <strong>feasible set</strong> $B \subset X$: the bundles that are both conceivable and actually obtainable.</li><li>The <strong>preference relation</strong> $\succsim$: a rule for comparing any two bundles. Here $x_1 \succsim x_2$ means "$x_1$ is at least as good as $x_2$."</li></ul>
+<p>From $\succsim$ we get two derived relations:</p>
+<ul><li><strong>Strict preference:</strong> $x_1 \succ x_2$ means $x_1 \succsim x_2$ and not $x_2 \succsim x_1$.</li><li><strong>Indifference:</strong> $x_1 \sim x_2$ means $x_1 \succsim x_2$ and $x_2 \succsim x_1$.</li></ul>
+<h2 id="2-why-it-matters">2. Why it matters</h2>
+<p>Once preferences are written as a utility function $u$, the consumer's problem becomes a numerical optimization problem. A utility function assigns numbers so that a bigger number means a better bundle: $u(A) &gt; u(B)$ if and only if $A \succ B$. Every later page (demand, cost, production) depends on this step.</p>
+<h2 id="3-theorem-or-key-result">3. Theorem or key result</h2>
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Axioms of rational choice (Axioms 1 to 5)</span></div><ul><li><strong>Axiom 1, completeness.</strong> For all $x_1, x_2 \in X$, either $x_1 \succsim x_2$ or $x_2 \succsim x_1$. The consumer can compare any two bundles.</li><li><strong>Axiom 2, transitivity.</strong> If $x_1 \succsim x_2$ and $x_2 \succsim x_3$, then $x_1 \succsim x_3$. Comparisons link together consistently.</li><li><strong>Axiom 3, continuity.</strong> The sets $\succsim(x) = \{x' : x' \succsim x\}$ and $\precsim(x) = \{x' : x \succsim x'\}$ are closed. Sudden preference reversals do not occur.</li><li><strong>Axiom 4', local non-satiation.</strong> For every $x_0$ and every $\varepsilon &gt; 0$, some $x$ within $\varepsilon$ of $x_0$ satisfies $x \succ x_0$.</li><li><strong>Axiom 4, strict monotonicity.</strong> If $x_0 \ge x_1$ then $x_0 \succsim x_1$; if $x_0 \gg x_1$ then $x_0 \succ x_1$.</li><li><strong>Axiom 5', convexity.</strong> If $x_1 \succsim x_0$, then $t x_1 + (1-t) x_0 \succsim x_0$ for all $t \in [0,1]$.</li><li><strong>Axiom 5, strict convexity.</strong> If $x_1 \neq x_0$ and $x_1 \succsim x_0$, then $t x_1 + (1-t) x_0 \succ x_0$ for all $t \in (0,1)$.</li></ul></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Existence of a utility function (Theorem 1.1)</span></div><p>If $\succsim$ is complete, transitive, continuous and strictly monotonic, there is a continuous, real-valued $u : \mathbb{R}^n_+ \to \mathbb{R}$ that represents $\succsim$. That is, $u(x_0) \ge u(x_1) \iff x_0 \succsim x_1$.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Invariance to positive monotonic transforms (Theorem 1.2)</span></div><p>If $u$ represents $\succsim$, then $v$ also represents $\succsim$ <strong>if and only if</strong> $v(x) = f(u(x))$ for some strictly increasing function $f$. Utility numbers carry ordinal information only.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Properties of preferences and utility (Theorem 1.3)</span></div><p>Let $\succsim$ be represented by $u$.</p>
+<ol><li>$u$ is strictly increasing if and only if $\succsim$ is strictly monotonic.</li><li>$u$ is quasiconcave if and only if $\succsim$ is convex.</li><li>$u$ is strictly quasiconcave if and only if $\succsim$ is strictly convex.</li></ol></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Marginal utility and the MRS</span></div><p>The <strong>marginal utility</strong> of good $i$ is $MU_i = \partial u(x) / \partial x_i$. For two goods, the <strong>marginal rate of substitution</strong> is the absolute slope of the indifference curve, $MRS_{12} = MU_1 / MU_2$.</p></div>
+<h2 id="4-assumptions">4. Assumptions</h2>
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Completeness and transitivity</span></div><p>These two axioms allow the consumer to rank any finite list of bundles. Without them there is no ranking that a utility number can represent.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Continuity</span></div><p>This guarantees that the "at least as good as" sets are closed. It is what makes a continuous utility function possible (Theorem 1.1).</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Strict monotonicity</span></div><p>More of every good is strictly better. The indifference curves then slope down and do not bend upward.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Convexity</span></div><p>Balanced bundles are preferred to extreme ones. This is the reason indifference curves bow toward the origin. It is the source of the <strong>diminishing MRS</strong>.</p></div>
+<h2 id="5-example">5. Example</h2>
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 1: Comparing bundles with a utility function (PS1, Problem 2 setup)</span></div><p>The utility function is $u(x_1, x_2) = \min\{x_1, 2x_2\}$.</p>
+<p><strong>Indifference curves.</strong> For a level $\bar{u} \ge 0$, the indifference set is $\min\{x_1, 2x_2\} = \bar{u}$. This needs $x_1 \ge \bar{u}$ and $2x_2 \ge \bar{u}$, with at least one equality. So each indifference curve is <strong>L-shaped</strong> with its kink at $(\bar{u}, \bar{u}/2)$. For example, $\bar{u} = 1$ has its kink at $(1, 1/2)$, and $\bar{u} = 2$ has its kink at $(2, 1)$.</p>
+<p><strong>Monotonic?</strong> Yes. If $x \ge y$ then $x_1 \ge y_1$ and $2x_2 \ge 2y_2$, so $\min\{x_1, 2x_2\} \ge \min\{y_1, 2y_2\}$. It is not strictly increasing in each good separately, since $u(1,1) = 1 = u(1,2)$.</p>
+<p><strong>Concave?</strong> Yes. For $t \in [0,1]$, $t x_1 + (1-t) y_1 \ge t u(x) + (1-t) u(y)$ and $2(t x_2 + (1-t) y_2) \ge t u(x) + (1-t) u(y)$. Therefore $u(tx + (1-t)y) \ge t u(x) + (1-t) u(y)$.</p>
+<p><strong>Strictly concave?</strong> No. With $x = (1,1)$ and $y = (2,2)$, the midpoint gives $u = 3/2$, which equals the average $\tfrac{1}{2}(1) + \tfrac{1}{2}(2) = 3/2$. The strict inequality fails.</p>
+<p><strong>Quasiconcave?</strong> Yes, because every concave function is quasiconcave. It can also be checked directly from the definition.</p>
+<p><strong>Strictly quasiconcave?</strong> No. With $x = (1,1)$ and $y = (1,2)$, both have $u = 1$, and every mix $t x + (1-t) y$ keeps first coordinate 1, so $u = 1$ again. The inequality is not strict.</p>
+<p><strong>Convex preferences?</strong> Yes, since $u$ is quasiconcave (Theorem 1.3). <strong>Strictly convex?</strong> No: $x = (1,1)$ and $y = (1,2)$ are indifferent, and their mixes are also indifferent, not strictly preferred.</p></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 2: Slide practice problem, preferences and utility (lecture 03)</span></div><div class="block-question"><p class="part-label">Question</p><p>Consider $u(x_1, x_2) = x_1^{1/2} x_2^{1/2}$ on $\mathbb{R}^2_+$.</p>
+<ol><li>Compare the bundles $A = (4, 9)$ and $B = (6, 6)$. Which is preferred?</li><li>Does $v(x_1, x_2) = \ln u(x_1, x_2)$ represent the same preferences? Explain.</li><li>Is the utility function strictly increasing?</li><li>Is the utility function quasiconcave?</li><li>Find the marginal rate of substitution $MRS_{12}(x_1, x_2)$.</li></ol></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><ol><li>$u(A) = \sqrt{4}\sqrt{9} = 2 \cdot 3 = 6$ and $u(B) = \sqrt{6}\sqrt{6} = 6$. The consumer is <strong>indifferent</strong>: $A \sim B$.</li><li>Yes. $\ln$ is strictly increasing on positive numbers, so $v = f(u)$ with $f = \ln$ is a strictly increasing transform of $u$. By Theorem 1.2, $v$ represents the same preferences.</li><li>Yes. $\partial u / \partial x_1 = \tfrac{1}{2}(x_2 / x_1)^{1/2} &gt; 0$ and $\partial u / \partial x_2 = \tfrac{1}{2}(x_1 / x_2)^{1/2} &gt; 0$ for every bundle with $x_1, x_2 &gt; 0$.</li><li>Yes. Cobb-Douglas exponents that sum to 1 give a concave function, and every concave function is quasiconcave.</li><li>$MRS_{12} = \dfrac{MU_1}{MU_2} = \dfrac{\tfrac{1}{2}(x_2/x_1)^{1/2}}{\tfrac{1}{2}(x_1/x_2)^{1/2}} = \dfrac{x_2}{x_1}$.</li></ol></div></div>
+<h2 id="8-assignment-problem-set-practice">8. Assignment / problem-set practice</h2>
+<div class="block block-ps"><div class="block-head"><span class="tag tag-ps">Assignment / Problem Set</span> <span class="block-title">Problem Set 1, Problem 2: Properties of $\min\{x_1, 2x_2\}$</span></div><div class="block-question"><p class="part-label">Question</p><p>Consider the utility function $u(x_1, x_2) = \min\{x_1, 2x_2\}$. (a) Draw several indifference curves. (b) Determine whether the utility function is monotonic, concave, strictly concave, quasiconcave, and strictly quasiconcave. For each property, either prove it or provide a counterexample. (c) Does this utility function represent convex preferences? Does it represent strictly convex preferences? Justify your answers. (d) Suppose the feasible set is convex. Can every local maximum be a global maximum? If yes, explain why. If not, identify an additional assumption under which the statement would be true.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p><strong>(a)</strong> The indifference curves are L-shaped, with kinks at $(\bar{u}, \bar{u}/2)$, as in Example 1 above.</p>
+<p><strong>(b)</strong> Monotonic: yes (see Example 1). Concave: yes. Strictly concave: no, by the counterexample $x = (1,1)$, $y = (2,2)$, $t = 1/2$. Quasiconcave: yes. A direct proof: let $m = \min\{u(x), u(y)\}$. Then $x_1, 2x_2, y_1, 2y_2 \ge m$, so $z = tx + (1-t)y$ has $z_1 \ge m$ and $2z_2 \ge m$, hence $u(z) \ge m$. Strictly quasiconcave: no, by the counterexample $x = (1,1)$, $y = (1,2)$.</p>
+<p><strong>(c)</strong> Because $u$ is quasiconcave, its upper contour sets are convex, so the preferences are <strong>convex</strong>. They are <strong>not strictly convex</strong>, because $x = (1,1) \sim y = (1,2)$ and every mix is also indifferent.</p>
+<p><strong>(d)</strong> Yes. Suppose $x^*$ is a local maximum but $y$ is feasible with $u(y) &gt; u(x^*)$. The mix $x_t = (1-t) x^* + t y$ is feasible by convexity of the feasible set. Concavity gives $u(x_t) \ge (1-t) u(x^*) + t u(y) &gt; u(x^*)$ for every $t &gt; 0$. For small $t$, $x_t$ is arbitrarily close to $x^*$, contradicting local maximality. So every local maximum is a global maximum.</p></div></div>
+<h2 id="9-quick-review">9. Quick review</h2>
+<ul><li>Four building blocks: consumption set $X$, bundle $x$, feasible set $B$, preference relation $\succsim$.</li><li>Axioms: <strong>completeness, transitivity, continuity, monotonicity, convexity</strong>. These give a continuous utility function (Theorem 1.1).</li><li>Utility is <strong>ordinal</strong>: any strictly increasing transform $f(u)$ gives the same preferences.</li><li>Convex preferences $\iff$ quasiconcave $u$. Strictly convex $\iff$ strictly quasiconcave $u$.</li><li><strong>Common mistake:</strong> concluding that a function is strictly concave because it is concave. $\min\{x_1, 2x_2\}$ is concave but not strictly concave.</li></ul><nav class="pager" aria-label="Previous and next topic"><a class="prev" href="02-math-topology-convexity-fixed-points.html"><span class="small">&larr; Previous</span><br>Math tools 2: Topology, convexity and fixed points</a><a class="all" href="../index.html#topics">Back to topic list</a><a class="next" href="04-consumer-theory-2-utility-maximization.html"><span class="small">Next &rarr;</span><br>Consumer theory 2: Utility maximization and Marshallian demand</a></nav></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../index.html">Back to course home</a> &middot; <a href="../index.html#topics">Back to topic list</a></p>
+    <p class="small">Built from ECON 6013 (Fall 2026, Dr. Minhae Kim) course files. Study aid only; the lecture notes, exams and problem sets are the official sources.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topics in consumer theory 4: Risk aversion, certainty equivalents and insurance | ECON 6013 Study Guide</title>
+<meta name="description" content="Uniqueness of the VNM utility function, risk aversion and concavity, certainty equivalents and risk premia, the Arrow-Pratt measure, CARA and DARA, and full insurance at fair odds.">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  chtml: { scale: 1, displayAlign: "left", displayIndent: "0" },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script defer src="../assets/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">ECON 6013 Study Guide</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#topics">All topics</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap topic"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="../index.html#topics">Topics</a> &rsaquo; <span>Topics in consumer theory</span></nav><p class="kicker">Topics in consumer theory &middot; Lecture 10 (slides and handout); Jehle and Reny Ch. 2.4</p><h1>Topics in consumer theory 4: Risk aversion, certainty equivalents and insurance</h1><p class="source-note"><strong>Source note:</strong> Lecture 10 slides (Econ 6013 AU26). Worksheet 5 (Problems 1 and 2, solution file) and Midterm 1, Problem 3 (60 points, with solutions) are placed here. Two slide examples with no written answers in the file (certainty equivalent with ln, and the Cobb-Douglas utility check) have generated solutions.</p><nav class="on-page" aria-label="On this page"><p><strong>On this page</strong></p><ul><li><a href="#1-simple-explanation">1. Simple explanation</a></li><li><a href="#2-why-it-matters">2. Why it matters</a></li><li><a href="#3-theorem-or-key-result">3. Theorem or key result</a></li><li><a href="#4-assumptions">4. Assumptions</a></li><li><a href="#5-example">5. Example</a></li><li><a href="#6-worksheet-practice">6. Worksheet practice</a></li><li><a href="#7-midterm-practice">7. Midterm practice</a></li><li><a href="#9-quick-review">9. Quick review</a></li></ul></nav><h2 id="1-simple-explanation">1. Simple explanation</h2>
+<p>A von Neumann-Morgenstern (VNM) utility function $u(w)$ gives a number for each level of wealth $w$, and a gamble is ranked by its expected utility $E[u]$. The <strong>shape</strong> of $u$ tells us how the consumer feels about risk.</p>
+<ul><li><strong>Risk averse:</strong> the consumer prefers the sure amount equal to the expected wealth to the gamble itself. Formally, $u(E[g]) &gt; u(g)$. This happens when $u$ is <strong>strictly concave</strong>.</li><li><strong>Risk neutral:</strong> $u$ is linear, and the consumer is indifferent between the gamble and its expected wealth.</li><li><strong>Risk loving:</strong> $u$ is strictly convex, and the consumer prefers the gamble.</li></ul>
+<p>Two numbers summarize risk attitude:</p>
+<ul><li>The <strong>certainty equivalent</strong> $CE$ is the sure wealth that gives the same utility as the gamble: $u(CE) = E[u(g)]$.</li><li>The <strong>risk premium</strong> $P$ is the amount of expected wealth the consumer would give up to avoid the gamble: $P = E[g] - CE$.</li></ul>
+<h2 id="2-why-it-matters">2. Why it matters</h2>
+<p>These measures tell us how much a consumer would pay for insurance, and how much risk a consumer will take in an investment. The Arrow-Pratt measure of absolute risk aversion lets us compare two consumers and tells us how risky investment changes with wealth.</p>
+<h2 id="3-theorem-or-key-result">3. Theorem or key result</h2>
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Uniqueness of VNM utility (Theorem 2.8)</span></div><p>$v$ represents the same preferences over gambles as the VNM utility $u$ if and only if $v(g) = \alpha + \beta u(g)$ for some scalar $\alpha$ and some $\beta &gt; 0$. VNM utility is unique up to a <strong>positive affine transformation</strong>. This is stronger than ordinal utility, because ratios of utility differences have behavioral meaning.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Risk attitude and the shape of $u$</span></div><p>For a two-outcome gamble $g = (p \circ w_1, (1-p) \circ w_2)$, with $E[g] = p w_1 + (1-p) w_2$ and $u(g) = p u(w_1) + (1-p) u(w_2)$: if $u$ is strictly concave, then $u(E[g]) &gt; u(g)$ for every non-degenerate gamble. So the consumer is risk averse.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Certainty equivalent and risk premium (definitions)</span></div><p>The certainty equivalent $CE$ of a simple gamble $g$ satisfies $u(g) = u(CE)$. The risk premium $P$ satisfies $u(g) = u(E(g) - P)$. Clearly $P = E(g) - CE$.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Arrow-Pratt measure of absolute risk aversion (Definition 2.6)</span></div><div class="math-block" tabindex="0">$$R_a(w) = -\frac{u''(w)}{u'(w)}.$$</div>
+<p>$R_a &gt; 0$ means risk averse, $R_a = 0$ risk neutral, and $R_a &lt; 0$ risk loving. A consumer with $-u''/u' &gt; -v''/v'$ at every $w$ is more risk averse. Then $u$ is an increasing, concave transformation of $v$, and the certainty equivalent under $u$ is lower.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Jensen's inequality</span></div><p>If $f$ is concave, $f\left(\int x \, dF\right) \ge \int f(x) \, dF$ for any distribution $F$. This is the reason strict concavity makes $u(E[g]) &gt; E[u(g)]$.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Absolute risk aversion as wealth changes</span></div><ul><li><strong>CARA</strong> (constant absolute risk aversion): $R_a(w)$ is constant. Example: $u(w) = -e^{-cw}$.</li><li><strong>DARA</strong> (decreasing absolute risk aversion): $R_a(w)$ falls as $w$ rises. Example: $u(w) = \ln w$, where $R_a(w) = 1/w$.</li><li><strong>IARA</strong>: $R_a(w)$ rises as $w$ rises.</li></ul>
+<p>Under DARA, a consumer invests more dollars in the risky asset as wealth rises.</p></div>
+<h2 id="4-assumptions">4. Assumptions</h2>
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Strictly increasing VNM utility</span></div><p>$u'(w) &gt; 0$. More wealth is better. Needed for the investment and insurance first-order conditions to have the right sign.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Differentiability and concavity</span></div><p>For the Arrow-Pratt measure, $u$ must be twice differentiable. Risk aversion corresponds to strict concavity, so $u'' &lt; 0$.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Actuarially fair insurance</span></div><p>The insurance premium per dollar of coverage equals the probability of loss, $\rho = \alpha$. With this price, the insurer's expected profit is zero. If the premium is higher, full insurance is no longer optimal.</p></div>
+<h2 id="5-example">5. Example</h2>
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 1: Full insurance at fair odds (slide example)</span></div><p>A consumer has initial wealth $w_0$. A loss of $L$ occurs with probability $\alpha \in (0,1)$. Insurance covers $x$ dollars and costs $\rho$ per dollar of coverage. With actuarially fair insurance, $\rho = \alpha$.</p>
+<p>The expected utility is</p>
+<div class="math-block" tabindex="0">$$\alpha\, u(w_0 - \alpha x - L + x) + (1 - \alpha)\, u(w_0 - \alpha x).$$</div>
+<p>Differentiating with respect to $x$ and setting the derivative to zero gives</p>
+<div class="math-block" tabindex="0">$$(1-\alpha)\alpha\, u'(w_0 - \alpha x - L + x) - \alpha(1-\alpha)\, u'(w_0 - \alpha x) = 0.$$</div>
+<p>Dividing by $(1-\alpha)\alpha$: $u'(w_0 - \alpha x - L + x) = u'(w_0 - \alpha x)$. Since $u'' &lt; 0$, $u'$ is strictly decreasing, so it is one-to-one. Therefore $w_0 - \alpha x - L + x = w_0 - \alpha x$, which gives $x = L$.</p>
+<p><strong>Conclusion:</strong> actuarially fair insurance plus risk aversion gives <strong>full insurance</strong>.</p></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 2: Certainty equivalent and risk premium with $u(w) = \sqrt{w}$ (slide example, generated solution)</span></div><div class="block-question"><p class="part-label">Question</p><p>Let $u(w) = \sqrt{w}$ and $g = (\tfrac{1}{2} \circ 100, \tfrac{1}{2} \circ 0)$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><p>$E[u(g)] = \tfrac{1}{2}\sqrt{100} + \tfrac{1}{2}\sqrt{0} = 5$. Then $\sqrt{CE} = 5$, so $CE = 25$. The expected wealth is $E[g] = 50$, so the risk premium is $P = 50 - 25 = 25$.</p></div></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 3: Certainty equivalent with $u(w) = \ln w$ (slide example, generated solution)</span></div><div class="block-question"><p class="part-label">Question</p><p>Let $u(w) = \ln w$. Let $g$ be a 50-50 gamble of winning or losing $h$ around initial wealth $w_0 &gt; h &gt; 0$: $g = (\tfrac{1}{2} \circ (w_0 + h), \tfrac{1}{2} \circ (w_0 - h))$, so $E[g] = w_0$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><p>$\ln CE = \tfrac{1}{2}\ln(w_0 + h) + \tfrac{1}{2}\ln(w_0 - h) = \ln\sqrt{(w_0+h)(w_0-h)}$, so</p>
+<div class="math-block" tabindex="0">$$CE = \sqrt{w_0^2 - h^2}.$$</div>
+<p>Since $\sqrt{w_0^2 - h^2} &lt; w_0$, the risk premium $P = w_0 - \sqrt{w_0^2 - h^2}$ is positive. The consumer is risk averse.</p></div></div>
+<h2 id="6-worksheet-practice">6. Worksheet practice</h2>
+<div class="block block-ws"><div class="block-head"><span class="tag tag-ws">Worksheet</span> <span class="block-title">Worksheet 5, Problem 1: A compound gamble, certainty equivalent and risk premium</span></div><div class="block-question"><p class="part-label">Question</p><p>A fair coin is flipped.</p>
+<ul><li>If the first flip is Heads, flip the coin again. Heads pays &#36;16 and Tails pays &#36;4.</li><li>If the first flip is Tails, receive &#36;0.</li></ul>
+<ol><li>Reduce the compound gamble to an equivalent simple gamble.</li><li>Suppose $u(w) = \sqrt{w}$. Calculate the expected utility of the gamble.</li><li>Calculate the expected monetary payoff $E[g]$.</li><li>Find the certainty equivalent $CE$, where $u(CE) = E[u(w)]$.</li><li>Find the risk premium $P = E[g] - CE$.</li><li>Is the consumer risk averse, risk neutral, or risk loving? Explain briefly.</li></ol></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><ol><li>$P(\$16) = \tfrac{1}{2} \cdot \tfrac{1}{2} = \tfrac{1}{4}$, $P(\$4) = \tfrac{1}{4}$ and $P(\$0) = \tfrac{1}{2}$. The simple gamble is $g = (\tfrac{1}{4} \circ \$16, \tfrac{1}{4} \circ \$4, \tfrac{1}{2} \circ \$0)$.</li><li>$E[u(w)] = \tfrac{1}{4}\sqrt{16} + \tfrac{1}{4}\sqrt{4} + \tfrac{1}{2}\sqrt{0} = 1 + \tfrac{1}{2} = 1.5$.</li><li>$E[g] = \tfrac{1}{4}(16) + \tfrac{1}{4}(4) + \tfrac{1}{2}(0) = 5$.</li><li>$\sqrt{CE} = 1.5$, so $CE = 2.25$.</li><li>$P = 5 - 2.25 = 2.75$.</li><li>The consumer is <strong>risk averse</strong>. $u(w) = \sqrt{w}$ is strictly concave, since $u''(w) = -\tfrac{1}{4} w^{-3/2} &lt; 0$. Also $CE = 2.25 &lt; 5 = E[g]$, and the risk premium $P = 2.75 &gt; 0$.</li></ol></div></div>
+
+<div class="block block-ws"><div class="block-head"><span class="tag tag-ws">Worksheet</span> <span class="block-title">Worksheet 5, Problem 2: CARA or DARA</span></div><div class="block-question"><p class="part-label">Question</p><p>For each utility function, compute $R_a(w) = -u''(w)/u'(w)$ and classify it as CARA or DARA. $u_1(w) = -e^{-0.2w}$, and $u_2(w) = \ln w$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><ul><li>$u_1(w) = -e^{-0.2w}$: $u'_1 = 0.2 e^{-0.2w}$ and $u''_1 = -0.04 e^{-0.2w}$. So $R_a(w) = \dfrac{0.04 e^{-0.2w}}{0.2 e^{-0.2w}} = 0.2$. It is constant, so $u_1$ exhibits <strong>CARA</strong>.</li><li>$u_2(w) = \ln w$: $u'_2 = 1/w$ and $u''_2 = -1/w^2$. So $R_a(w) = \dfrac{1/w^2}{1/w} = \dfrac{1}{w}$. It falls as wealth rises, so $u_2$ exhibits <strong>DARA</strong>.</li></ul></div></div>
+<h2 id="7-midterm-practice">7. Midterm practice</h2>
+<div class="block block-mid"><div class="block-head"><span class="tag tag-mid">Midterm</span> <span class="block-title">Midterm 1, Problem 3 (60 points): Gamble, certainty equivalent, risk premium and risk aversion</span></div><div class="block-question"><p class="part-label">Question</p><p>A consumer has von Neumann-Morgenstern utility over wealth $u(w) = \sqrt{w}$, $w &gt; 0$. Initial wealth is $w_0 = 25$. The consumer faces the gamble $\tilde{z}$ that pays $+11$ with probability $\tfrac{1}{2}$ and $-9$ with probability $\tfrac{1}{2}$. Final wealth is $w_0 + \tilde{z}$.</p>
+<p>(a) (10 points) Compute the expected value of the gamble, $E[\tilde{z}]$, and the expected final wealth, $E[w_0 + \tilde{z}]$. (b) (10 points) Compute the consumer's expected utility from accepting the gamble. (c) (20 points) Find the certainty equivalent of final wealth and the associated risk premium. (d) (20 points) Compute the Arrow-Pratt measure of absolute risk aversion. Is this consumer characterized by increasing, constant, or decreasing absolute risk aversion?</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p><strong>(a)</strong> $E[\tilde{z}] = \tfrac{1}{2}(11) + \tfrac{1}{2}(-9) = 1$. Expected final wealth is $E[w_0 + \tilde{z}] = 25 + 1 = 26$.</p>
+<p><strong>(b)</strong> Final wealth is $25 + 11 = 36$ with probability $\tfrac{1}{2}$, and $25 - 9 = 16$ with probability $\tfrac{1}{2}$. So</p>
+<div class="math-block" tabindex="0">$$E[u(w_0 + \tilde{z})] = \tfrac{1}{2}\sqrt{36} + \tfrac{1}{2}\sqrt{16} = \tfrac{1}{2}(6) + \tfrac{1}{2}(4) = 5.$$</div>
+<p><strong>(c)</strong> The certainty equivalent satisfies $u(CE) = E[u(w_0 + \tilde{z})]$. So $\sqrt{CE} = 5$, which gives $CE = 25$. The risk premium is $\pi = E[w_0 + \tilde{z}] - CE = 26 - 25 = 1$. The consumer would give up one unit of expected wealth to avoid the risk.</p>
+<p><strong>(d)</strong> $u'(w) = \dfrac{1}{2\sqrt{w}}$ and $u''(w) = -\dfrac{1}{4 w^{3/2}}$. So</p>
+<div class="math-block" tabindex="0">$$A(w) = -\frac{u''(w)}{u'(w)} = \frac{1/(4w^{3/2})}{1/(2w^{1/2})} = \frac{1}{2w}.$$</div>
+<p>Differentiating, $A'(w) = -\dfrac{1}{2w^2} &lt; 0$. So the consumer has <strong>decreasing absolute risk aversion (DARA)</strong>. As wealth rises, the consumer becomes less averse to a fixed-size absolute risk.</p></div></div>
+<h2 id="9-quick-review">9. Quick review</h2>
+<ul><li><strong>Risk averse</strong> $\iff$ $u$ strictly concave $\iff$ $R_a(w) = -u''/u' &gt; 0$. Jensen: $E[u(g)] &lt; u(E[g])$.</li><li><strong>CE</strong> solves $u(CE) = E[u(g)]$. <strong>Risk premium</strong> $P = E[g] - CE$.</li><li><strong>Arrow-Pratt:</strong> a more concave $u$ (larger $R_a$) means more risk aversion. The CE is lower.</li><li><strong>CARA:</strong> $R_a$ constant (for example $-e^{-cw}$). <strong>DARA:</strong> $R_a$ falls with wealth (for example $\ln w$).</li><li><strong>Full insurance:</strong> risk-averse consumer + actuarially fair premium gives $x = L$.</li><li><strong>Common mistake:</strong> writing $E[u(g)] = u(E[g])$. For risk-averse consumers the inequality is strict in the other direction.</li></ul><nav class="pager" aria-label="Previous and next topic"><a class="prev" href="09-topics-consumer-3-expected-utility.html"><span class="small">&larr; Previous</span><br>Topics in consumer theory 3: Choice under uncertainty and expected utility</a><a class="all" href="../index.html#topics">Back to topic list</a><a class="next" href="11-theory-of-firm-1-production.html"><span class="small">Next &rarr;</span><br>Theory of the firm 1: Production technology, substitution and returns to scale</a></nav></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../index.html">Back to course home</a> &middot; <a href="../index.html#topics">Back to topic list</a></p>
+    <p class="small">Built from ECON 6013 (Fall 2026, Dr. Minhae Kim) course files. Study aid only; the lecture notes, exams and problem sets are the official sources.</p>
+  </div>
+</footer>
+</body>
+</html>

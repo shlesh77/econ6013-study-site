@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General equilibrium 2: Aggregate excess demand, Walras&#x27; law and Walrasian equilibrium | ECON 6013 Study Guide</title>
+<meta name="description" content="Aggregate excess demand and its properties (continuity, homogeneity, Walras&#x27; law), the implication that one market clears when the others do, and the definition of a Walrasian equilibrium.">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  chtml: { scale: 1, displayAlign: "left", displayIndent: "0" },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script defer src="../assets/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">ECON 6013 Study Guide</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#topics">All topics</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap topic"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="../index.html#topics">Topics</a> &rsaquo; <span>General equilibrium</span></nav><p class="kicker">General equilibrium &middot; Lecture 19 (slides, November 12, 2026)</p><h1>General equilibrium 2: Aggregate excess demand, Walras&#x27; law and Walrasian equilibrium</h1><p class="source-note"><strong>Source note:</strong> Lecture 19 slides "General Equilibrium 2" (Econ 6013 AU26). Lecture 19 handout is a fill-in version and is not used as the teaching source. Assumption 5.1 and the existence result cited in later slides (Theorem 5.5) are not reproduced in full here. The concept check has a generated solution.</p><nav class="on-page" aria-label="On this page"><p><strong>On this page</strong></p><ul><li><a href="#1-simple-explanation">1. Simple explanation</a></li><li><a href="#2-why-it-matters">2. Why it matters</a></li><li><a href="#3-theorem-or-key-result">3. Theorem or key result</a></li><li><a href="#4-assumptions">4. Assumptions</a></li><li><a href="#5-example">5. Example</a></li><li><a href="#6-worksheet-practice">6. Worksheet practice</a></li><li><a href="#7-midterm-practice">7. Midterm practice</a></li><li><a href="#8-assignment-problem-set-practice">8. Assignment / problem-set practice</a></li><li><a href="#9-quick-review">9. Quick review</a></li></ul></nav><h2 id="1-simple-explanation">1. Simple explanation</h2>
+<p><strong>Aggregate excess demand</strong> for good $k$ is what all consumers want to buy minus what they have in total: $z_k(p) = \sum_i x^i_k(p, p \cdot e^i) - \sum_i e^i_k$. A <strong>Walrasian equilibrium</strong> is a price vector $p^* \gg 0$ at which excess demand is zero in every market, so all markets clear at once. Walras' law says that the value of excess demand is always zero, so one market's imbalance is always matched by the others.</p>
+<h2 id="2-why-it-matters">2. Why it matters</h2>
+<p>Walras' law is a constraint that links all markets. It means we need to check fewer market-clearing conditions: if $n - 1$ markets clear, the last one must also clear. The properties of excess demand (continuity and homogeneity) are what allow existence results to be proved.</p>
+<h2 id="3-theorem-or-key-result">3. Theorem or key result</h2>
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Theorem 5.2 (properties of aggregate excess demand)</span></div><p>If each consumer's utility satisfies Assumption 5.1, then for all $p \gg 0$:</p>
+<ol><li><strong>Continuity:</strong> $z(\cdot)$ is continuous at $p$.</li><li><strong>Homogeneity:</strong> $z(\lambda p) = z(p)$ for all $\lambda &gt; 0$.</li><li><strong>Walras' law:</strong> $p \cdot z(p) = 0$.</li></ol></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Proof sketch</span></div><ul><li>Continuity: individual demand is continuous in prices, and $z$ is a finite sum of demands minus endowments.</li><li>Homogeneity: $x^i(\lambda p, \lambda p \cdot e^i) = x^i(p, p \cdot e^i)$, since demand depends on relative prices and income in the same ratio.</li><li>Walras' law: with strongly increasing utility each consumer exhausts the budget, $p \cdot x^i = p \cdot e^i$. Summing over consumers and reversing the order of summation gives $p \cdot z(p) = 0$.</li></ul></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Implications of Walras' law</span></div><p>In a two-good economy with $p \gg 0$, $p_1 z_1(p) = -p_2 z_2(p)$. If $z_1 &gt; 0$ then $z_2 &lt; 0$, so excess demand in one market is offset by excess supply in the other. If $z_1 = 0$ then $z_2 = 0$. More generally, if $n - 1$ markets clear, the remaining market must also clear.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Definition 5.5 (Walrasian equilibrium)</span></div><p>A price vector $p^* \in \mathbb{R}^n_{++}$ is a Walrasian equilibrium if $z(p^*) = 0$. All markets clear simultaneously, and each consumer's demand is optimal at $p^*$ given its income $p^* \cdot e^i$.</p></div>
+<h2 id="4-assumptions">4. Assumptions</h2>
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Assumption 5.1 (consumer preferences)</span></div><p>Each consumer's utility satisfies the conditions in the slides, which are used to make each demand well defined and continuous in prices. The exact statement is not reproduced on this page. The proofs above use strongly increasing utility, which makes each consumer exhaust the budget.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Strictly positive prices</span></div><p>Walras' law and homogeneity are stated for $p \gg 0$. Boundary prices need separate treatment.</p></div>
+<h2 id="5-example">5. Example</h2>
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Concept check: Walras' law (slides, generated solution)</span></div><div class="block-question"><p class="part-label">Question</p><p>Suppose a three-good economy has prices $p = (2, 3, 1)$ and aggregate excess demand $z(p) = (3, -1, z_3)$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><ol><li>Walras' law gives $p \cdot z = 2(3) + 3(-1) + 1 \cdot z_3 = 0$. So $6 - 3 + z_3 = 0$ and $z_3 = -3$.</li><li>Goods 1 has excess demand, since $z_1 = 3 &gt; 0$. Goods 2 and 3 have excess supply, since $z_2 = -1 &lt; 0$ and $z_3 = -3 &lt; 0$.</li><li>Yes. If markets 1 and 2 clear, then $z_1 = z_2 = 0$, and Walras' law forces $z_3 = 0$.</li></ol></div></div>
+<h2 id="6-worksheet-practice">6. Worksheet practice</h2>
+<p>No worksheet item is placed on this page.</p>
+<h2 id="7-midterm-practice">7. Midterm practice</h2>
+<p>No midterm item in the provided files is labeled as Lecture 19 material.</p>
+<h2 id="8-assignment-problem-set-practice">8. Assignment / problem-set practice</h2>
+<p>Problem Set 5 (all four problems, with provided solutions) is placed on the <a href="21-general-equilibrium-4-welfare-production.html">General equilibrium 4</a> page. Problem 2 of that set asks you to prove the First Welfare Theorem using Walras' law.</p>
+<h2 id="9-quick-review">9. Quick review</h2>
+<ul><li><strong>Excess demand:</strong> $z(p) = \sum_i x^i(p) - \sum_i e^i$.</li><li><strong>Homogeneity:</strong> $z(\lambda p) = z(p)$, so only relative prices matter.</li><li><strong>Walras' law:</strong> $p \cdot z(p) = 0$. With $n - 1$ markets cleared, the last one clears too.</li><li><strong>Walrasian equilibrium:</strong> $z(p^*) = 0$ with $p^* \gg 0$.</li><li><strong>Common mistake:</strong> checking every market when Walras' law makes one check redundant.</li></ul><nav class="pager" aria-label="Previous and next topic"><a class="prev" href="18-general-equilibrium-1-edgeworth.html"><span class="small">&larr; Previous</span><br>General equilibrium 1: Exchange economies, the Edgeworth box and the contract curve</a><a class="all" href="../index.html#topics">Back to topic list</a><a class="next" href="20-general-equilibrium-3-walrasian.html"><span class="small">Next &rarr;</span><br>General equilibrium 3: Walrasian equilibrium allocations in the Edgeworth box</a></nav></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../index.html">Back to course home</a> &middot; <a href="../index.html#topics">Back to topic list</a></p>
+    <p class="small">Built from ECON 6013 (Fall 2026, Dr. Minhae Kim) course files. Study aid only; the lecture notes, exams and problem sets are the official sources.</p>
+  </div>
+</footer>
+</body>
+</html>

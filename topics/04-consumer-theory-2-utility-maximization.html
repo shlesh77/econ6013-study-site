@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consumer theory 2: Utility maximization and Marshallian demand | ECON 6013 Study Guide</title>
+<meta name="description" content="The budget set, existence and uniqueness of the best affordable bundle, the Lagrangian first-order conditions, Marshallian demand, and the indirect utility function with Roy&#x27;s identity.">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  chtml: { scale: 1, displayAlign: "left", displayIndent: "0" },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script defer src="../assets/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">ECON 6013 Study Guide</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#topics">All topics</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap topic"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="../index.html#topics">Topics</a> &rsaquo; <span>Consumer theory</span></nav><p class="kicker">Consumer theory &middot; Lecture 04 (slides and handout); Jehle and Reny Ch. 1.3 to 1.4</p><h1>Consumer theory 2: Utility maximization and Marshallian demand</h1><p class="source-note"><strong>Source note:</strong> Lecture 04 slides and handout (Econ 6013 AU26). Worksheet 2, Problem 1 (parts a to c) and Problem Set 1, Problems 1 and 4 (solution file) are placed here. Midterm 1, Problem 1 (Hicksian demands and expenditure) is on the Consumer theory 3 page. The slide practice problem has a generated solution.</p><nav class="on-page" aria-label="On this page"><p><strong>On this page</strong></p><ul><li><a href="#1-simple-explanation">1. Simple explanation</a></li><li><a href="#2-why-it-matters">2. Why it matters</a></li><li><a href="#3-theorem-or-key-result">3. Theorem or key result</a></li><li><a href="#4-assumptions">4. Assumptions</a></li><li><a href="#5-example">5. Example</a></li><li><a href="#6-worksheet-practice">6. Worksheet practice</a></li><li><a href="#8-assignment-problem-set-practice">8. Assignment / problem-set practice</a></li><li><a href="#9-quick-review">9. Quick review</a></li></ul></nav><h2 id="1-simple-explanation">1. Simple explanation</h2>
+<p>Preferences alone do not decide what a consumer buys. The consumer also faces <strong>prices</strong> $p$ and <strong>income</strong> $y$. The consumer then chooses the most preferred bundle that is affordable.</p>
+<ul><li>The <strong>budget set</strong> is $B = \{x \in \mathbb{R}^n_+ : p \cdot x \le y\}$. Here $p \cdot x = \sum_i p_i x_i$ is total spending.</li><li>The consumer solves $\max_{x \in \mathbb{R}^n_+} u(x)$ subject to $p \cdot x \le y$.</li><li>The solution $x^*$ is the <strong>Marshallian demand</strong>. It is written $x^* = x(p, y)$. It depends on prices and income.</li></ul>
+<p>Two things to check before solving: <strong>does</strong> a best bundle exist, and <strong>is</strong> it unique? Only then does it make sense to compute it.</p>
+<h2 id="2-why-it-matters">2. Why it matters</h2>
+<p>Marshallian demand is the object that economists estimate and use in policy. Every comparative statics result in the course (how demand responds to a price or income change) starts here. The first-order conditions also give the rule that at an interior optimum the marginal rate of substitution equals the price ratio.</p>
+<h2 id="3-theorem-or-key-result">3. Theorem or key result</h2>
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Existence of an optimal bundle (Weierstrass, applied to the budget set)</span></div><p>If the utility function is continuous and the budget set is non-empty and compact, a maximum exists. For $p \gg 0$ the budget set is closed and bounded, so it is compact, and it contains $0$.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Uniqueness of the optimal bundle</span></div><p>If $u$ is strictly quasiconcave and the budget set is convex, the maximizer $x^*$ is unique. The proof sketch uses convexity of $B$: two maximizers would give a mixed bundle that is strictly better, which is impossible.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">The budget constraint binds (strict monotonicity)</span></div><p>If preferences are strictly monotonic and $y &gt; 0$, the consumer spends all income: $p \cdot x^* = y$. Otherwise, some leftover money could buy more of a good and raise utility.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Sufficiency of the first-order conditions (Theorem 1.4)</span></div><p>Suppose $u$ is continuous and quasiconcave on $\mathbb{R}^n_+$, and $(p, y) \gg 0$. If $u$ is differentiable at $x^*$ and $(x^*, \lambda^*) \gg 0$ solves</p>
+<div class="math-block" tabindex="0">$$\frac{\partial u(x^*)}{\partial x_i} - \lambda^* p_i = 0, \quad i = 1, \dots, n, \qquad p \cdot x^* - y = 0,$$</div>
+<p>then $x^*$ solves the consumer's problem.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Differentiable demand (Theorem 1.5)</span></div><p>If $u$ is twice continuously differentiable, $\partial u(x^*) / \partial x_i &gt; 0$ for some $i$, and the bordered Hessian has a non-zero determinant at $x^*$, then $x(p, y)$ is differentiable at $(p_0, y_0)$. This makes it meaningful to talk about slopes of demand curves.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Tangency condition</span></div><p>At an interior optimum, the marginal rate of substitution equals the price ratio:</p>
+<div class="math-block" tabindex="0">$$MRS_{jk} = \frac{\partial u / \partial x_j}{\partial u / \partial x_k} = \frac{p_j}{p_k}.$$</div>
+<p>In a two-good picture, the indifference curve through $x^*$ is tangent to the budget line.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Indirect utility function and Roy's identity (Theorem 1.6)</span></div><p>The indirect utility function is $v(p, y) = u(x(p, y))$, the best attainable utility at $(p, y)$. If $u$ is continuous and strictly increasing, then $v$ is:</p>
+<ol><li>continuous on $\mathbb{R}^n_{++} \times \mathbb{R}_+$;</li><li>homogeneous of degree zero in $(p, y)$;</li><li>strictly increasing in $y$;</li><li>decreasing in $p$;</li><li>quasiconvex in $(p, y)$.</li></ol>
+<p><strong>Roy's identity:</strong> if $v$ is differentiable and $\partial v / \partial y \neq 0$, then</p>
+<div class="math-block" tabindex="0">$$x_i(p, y) = -\frac{\partial v(p, y) / \partial p_i}{\partial v(p, y) / \partial y}.$$</div></div>
+<h2 id="4-assumptions">4. Assumptions</h2>
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Strictly positive prices $p \gg 0$</span></div><p>This keeps the budget set bounded in every good. If some price is zero, the consumer can buy unlimited amounts of that good, and the maximum may not exist (see PS1, Problem 4(d)).</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Continuity of $u$</span></div><p>Needed for the Weierstrass theorem, which gives existence.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Strict quasiconcavity</span></div><p>Needed for uniqueness of $x^*$. Convex, strictly monotonic preferences deliver it.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Strictly positive, interior solution</span></div><p>The Lagrange first-order conditions in Theorem 1.4 need $x^* \gg 0$. Boundary solutions require the Kuhn-Tucker conditions instead.</p></div>
+<h2 id="5-example">5. Example</h2>
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 1: Utility maximization with $u = x_1 x_2$ (slides practice, worked out)</span></div><p>Let $u(x_1, x_2) = x_1 x_2$, $p_1 = 2$, $p_2 = 4$, and $y = 120$.</p>
+<p><strong>Step 1: Lagrangian.</strong> $\mathcal{L} = x_1 x_2 + \lambda (120 - 2x_1 - 4x_2)$.</p>
+<p><strong>Step 2: First-order conditions.</strong></p>
+<div class="math-block" tabindex="0">$$\frac{\partial \mathcal{L}}{\partial x_1} = x_2 - 2\lambda = 0, \qquad \frac{\partial \mathcal{L}}{\partial x_2} = x_1 - 4\lambda = 0, \qquad 2x_1 + 4x_2 = 120.$$</div>
+<p><strong>Step 3: Solve.</strong> From the first two, $x_2 = 2\lambda$ and $x_1 = 4\lambda$, so $x_1 = 2x_2$. The budget gives $2(2x_2) + 4x_2 = 120$, so $8x_2 = 120$ and $x_2 = 15$. Then $x_1 = 30$ and $\lambda = 7.5$.</p>
+<p><strong>Step 4: Check the tangency.</strong> $MRS_{12} = x_2 / x_1 = 15/30 = 1/2$, and $p_1/p_2 = 2/4 = 1/2$. They match.</p>
+<p><strong>Answer.</strong> $x^* = (30, 15)$, with $\lambda^* = 7.5$.</p>
+<p><strong>Worked solution (generated, please check).</strong> The lecture slides pose this problem but do not show a solution in the provided files.</p></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 2: Existence versus uniqueness (lecture example)</span></div><p>With $u = x_1 + x_2$ and budget $x_1 + x_2 \le 10$, every bundle with $x_1 + x_2 = 10$ gives $u = 10$. The optimum is <strong>not unique</strong>, for example $(10, 0)$, $(8, 2)$, $(5, 5)$. This utility is not strictly quasiconcave, so Theorem on uniqueness does not apply.</p></div>
+<h2 id="6-worksheet-practice">6. Worksheet practice</h2>
+<div class="block block-ws"><div class="block-head"><span class="tag tag-ws">Worksheet</span> <span class="block-title">Worksheet 2, Problem 1(a): Existence and uniqueness of the utility-maximization solution</span></div><div class="block-question"><p class="part-label">Question</p><p>Consider the Cobb-Douglas utility function $u(x_1, x_2) = x_1^{\alpha} x_2^{1-\alpha}$, $0 &lt; \alpha &lt; 1$, with $p \gg 0$ and $y &gt; 0$. The budget set is $B(p, y) = \{(x_1, x_2) \in \mathbb{R}^2_+ : p_1 x_1 + p_2 x_2 \le y\}$.</p>
+<p>Does the utility-maximization problem have a unique solution? Briefly justify your answer using properties of the utility function and the budget set.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p>The budget set is non-empty and compact because $p \gg 0$ and $y &gt; 0$. The utility function is continuous, so an optimum exists by the Weierstrass theorem. Any optimum must be interior, because a bundle on either axis gives zero utility while an interior feasible bundle gives strictly positive utility. Cobb-Douglas utility is strictly quasiconcave on $\mathbb{R}^2_{++}$ for $0 &lt; \alpha &lt; 1$, and the budget set is convex. So the maximizer is unique.</p></div></div>
+
+<div class="block block-ws"><div class="block-head"><span class="tag tag-ws">Worksheet</span> <span class="block-title">Worksheet 2, Problem 1(b): Marshallian demands</span></div><div class="block-question"><p class="part-label">Question</p><p>Derive the Marshallian demands $x_1(p, y)$ and $x_2(p, y)$ for the Cobb-Douglas utility in Problem 1(a).</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p>Utility is strictly increasing, so the budget binds: $p_1 x_1 + p_2 x_2 = y$. The Lagrangian is $\mathcal{L} = x_1^{\alpha} x_2^{1-\alpha} + \lambda (y - p_1 x_1 - p_2 x_2)$. The first-order conditions are</p>
+<div class="math-block" tabindex="0">$$\alpha x_1^{\alpha - 1} x_2^{1-\alpha} = \lambda p_1, \qquad (1-\alpha) x_1^{\alpha} x_2^{-\alpha} = \lambda p_2.$$</div>
+<p>Dividing the first by the second gives $\dfrac{\alpha}{1-\alpha}\dfrac{x_2}{x_1} = \dfrac{p_1}{p_2}$, so $x_2 = \dfrac{1-\alpha}{\alpha}\dfrac{p_1}{p_2} x_1$. Substituting into the budget gives $p_1 x_1 = \alpha y$. Therefore</p>
+<div class="math-block" tabindex="0">$$x_1(p, y) = \frac{\alpha y}{p_1}, \qquad x_2(p, y) = \frac{(1-\alpha) y}{p_2}.$$</div>
+<p>*(Note: the solution file writes the same demands. Cobb-Douglas spends the fraction $\alpha$ of income on Good 1.)*</p></div></div>
+
+<div class="block block-ws"><div class="block-head"><span class="tag tag-ws">Worksheet</span> <span class="block-title">Worksheet 2, Problem 1(c): Indirect utility function</span></div><div class="block-question"><p class="part-label">Question</p><p>Using the Marshallian demands from Problem 1(b), derive the indirect utility function $v(p, y)$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p>Substitute the demands into the utility function:</p>
+<div class="math-block" tabindex="0">$$v(p, y) = \left(\frac{\alpha y}{p_1}\right)^{\alpha} \left(\frac{(1-\alpha) y}{p_2}\right)^{1-\alpha} = \alpha^{\alpha}(1-\alpha)^{1-\alpha} \frac{y}{p_1^{\alpha} p_2^{1-\alpha}}.$$</div></div></div>
+<h2 id="8-assignment-problem-set-practice">8. Assignment / problem-set practice</h2>
+<div class="block block-ps"><div class="block-head"><span class="tag tag-ps">Assignment / Problem Set</span> <span class="block-title">Problem Set 1, Problem 1: Existence and uniqueness of optimal solutions</span></div><div class="block-question"><p class="part-label">Question</p><p>For each of the optimization problems below, discuss the existence and uniqueness of an optimal solution. State the theorem(s) that justify your conclusion. If the theorems covered in class do not establish existence or uniqueness, identify the missing assumption and decide whether the conclusion follows from the structure of the problem.</p>
+<p>(a) $\max_{x \in [0,1]} x^2$. (b) $\max_{x \in (0,1)} x^2$. (c) $\max_{x \in \mathbb{R}^2_{++}} \ln x_1 + \ln x_2$ subject to $p_1 x_1 + p_2 x_2 \le y$, where $p_1, p_2, y &gt; 0$. (d) $\max_{x \in \mathbb{R}^2_+} \min\{x_1, 2x_2\}$ subject to $p_1 x_1 + p_2 x_2 \le y$, where $p_1, p_2, y &gt; 0$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p><strong>(a)</strong> $[0,1]$ is non-empty and compact, and $x^2$ is continuous, so a maximum exists by Weierstrass. $x^2$ is strictly increasing on $[0,1]$, so the unique maximizer is $x^* = 1$. Uniqueness comes from strict monotonicity here, not from strict concavity: $x^2$ is strictly convex, not strictly concave.</p>
+<p><strong>(b)</strong> $x^2$ is continuous, but $(0,1)$ is not compact because it is not closed. For every $x \in (0,1)$ there is $\tilde{x} \in (x, 1)$ with $\tilde{x}^2 &gt; x^2$. The supremum $1$ is not attained, since $1 \notin (0,1)$. <strong>No optimum exists.</strong> The missing hypothesis is compactness.</p>
+<p><strong>(c)</strong> Utility is strictly increasing, so $p_1 x_1 + p_2 x_2 = y$. The Lagrangian gives $1/x_1 = \lambda p_1$ and $1/x_2 = \lambda p_2$, so $p_1 x_1 = p_2 x_2$. With the budget, $x_1^* = \dfrac{y}{2p_1}$ and $x_2^* = \dfrac{y}{2p_2}$. The problem is posed on the open set $\mathbb{R}^2_{++}$, so the Weierstrass theorem does not apply directly. Existence follows from the fact that utility goes to $-\infty$ as either good approaches zero, so the optimum is interior. $\ln x_1 + \ln x_2$ is strictly concave on $\mathbb{R}^2_{++}$ and the feasible set is convex, so the optimum is unique: $x^* = \left(\dfrac{y}{2p_1}, \dfrac{y}{2p_2}\right)$.</p>
+<p><strong>(d)</strong> The budget set is non-empty, closed and bounded, hence compact. $\min\{x_1, 2x_2\}$ is continuous, so a maximum exists. At the optimum $x_1 = 2x_2$, otherwise a small change would raise utility and save money. Then $p_1(2x_2) + p_2 x_2 = y$ gives $x_2^* = \dfrac{y}{2p_1 + p_2}$ and $x_1^* = \dfrac{2y}{2p_1 + p_2}$. The utility is concave but not strictly concave, so the strict-concavity theorem does not apply. The solution is still unique because $x_1 = 2x_2$ and the budget together determine one bundle.</p></div></div>
+
+<div class="block block-ps"><div class="block-head"><span class="tag tag-ps">Assignment / Problem Set</span> <span class="block-title">Problem Set 1, Problem 4: True or false statements about existence and differentiability</span></div><div class="block-question"><p class="part-label">Question</p><p>For each statement, determine whether it is true or false. If true, prove it by citing the appropriate theorem and verifying its assumptions. If false, give a counterexample or explain why it fails.</p>
+<p>(a) If the utility function is continuous, a utility-maximization problem always has an optimal solution. (b) If the utility function is continuous and the feasible set is compact, an optimal bundle exists. (c) If the feasible set is convex and the utility function is strictly concave, there is a unique optimal bundle. (d) If the utility function is continuous and strictly increasing, the indirect utility function is continuous even when some prices are zero. (e) If the utility function is continuous and strictly increasing, and the expenditure function is differentiable in prices, Hicksian demand can be recovered from the expenditure function.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p><strong>(a) False.</strong> Take $\max_{x \in (0,1)} u(x)$ with $u(x) = x$. $u$ is continuous, but $(0,1)$ is not compact, and no maximum is attained. Continuity alone is not enough; compactness of the feasible set is also needed.</p>
+<p><strong>(b) True.</strong> A continuous function on a non-empty compact set attains its maximum (Weierstrass).</p>
+<p><strong>(c) False.</strong> Convexity and strict concavity give at most one optimum. They do not guarantee that one exists. Take $\max_{x \in (0,1)} \ln x$. The set $(0,1)$ is convex and $\ln x$ is strictly concave, but $\sup = 0$ is not attained. Existence needs continuity and compactness, which is a separate assumption.</p>
+<p><strong>(d) False.</strong> The usual continuity result for $v$ requires $p \gg 0$. Take $u(x_1, x_2) = x_1 + x_2$, $p_1 = 0$, $p_2 &gt; 0$, and $y &gt; 0$. The budget is $p_2 x_2 \le y$, which puts no upper bound on $x_1$. Since $u$ is strictly increasing in $x_1$, utility is unbounded, and $v$ is not a finite, well-defined function at this price vector. Strict positivity of prices keeps the budget set bounded.</p>
+<p><strong>(e) True.</strong> By Shephard's lemma, $\partial e(p, u) / \partial p_i = x^h_i(p, u)$. So $x^h(p, u) = \nabla_p e(p, u)$.</p></div></div>
+<h2 id="9-quick-review">9. Quick review</h2>
+<ul><li><strong>Budget set</strong> $B = \{x \ge 0 : p \cdot x \le y\}$. With $p \gg 0$, it is compact and non-empty.</li><li><strong>Existence</strong> needs continuity and compactness (Weierstrass). <strong>Uniqueness</strong> needs strict quasiconcavity and a convex budget.</li><li>At an interior optimum: $\partial u / \partial x_i = \lambda p_i$, so $MRS_{jk} = p_j / p_k$.</li><li><strong>Roy's identity:</strong> $x_i = -(\partial v / \partial p_i) / (\partial v / \partial y)$.</li><li><strong>Common mistake:</strong> claiming that strict concavity alone guarantees an optimum. It does not; it only helps with uniqueness.</li></ul><nav class="pager" aria-label="Previous and next topic"><a class="prev" href="03-consumer-theory-1-preferences.html"><span class="small">&larr; Previous</span><br>Consumer theory 1: Preferences and utility</a><a class="all" href="../index.html#topics">Back to topic list</a><a class="next" href="05-consumer-theory-3-expenditure.html"><span class="small">Next &rarr;</span><br>Consumer theory 3: Expenditure minimization and duality</a></nav></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../index.html">Back to course home</a> &middot; <a href="../index.html#topics">Back to topic list</a></p>
+    <p class="small">Built from ECON 6013 (Fall 2026, Dr. Minhae Kim) course files. Study aid only; the lecture notes, exams and problem sets are the official sources.</p>
+  </div>
+</footer>
+</body>
+</html>

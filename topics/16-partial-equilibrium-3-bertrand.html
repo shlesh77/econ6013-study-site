@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partial equilibrium 3: Bertrand competition and monopolistic competition | ECON 6013 Study Guide</title>
+<meta name="description" content="Bertrand price competition with homogeneous products and why price equals marginal cost, the Bertrand paradox, differentiated-product pricing, and monopolistic competition with free entry.">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  chtml: { scale: 1, displayAlign: "left", displayIndent: "0" },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script defer src="../assets/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">ECON 6013 Study Guide</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#topics">All topics</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap topic"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="../index.html#topics">Topics</a> &rsaquo; <span>Partial equilibrium</span></nav><p class="kicker">Partial equilibrium &middot; Lecture 16 (slides, October 27, 2026)</p><h1>Partial equilibrium 3: Bertrand competition and monopolistic competition</h1><p class="source-note"><strong>Source note:</strong> Lecture 16 slides "Partial Equilibrium 3" (Econ 6013 AU26). Worksheet 9 (Cournot and Bertrand, with its provided solution). Concept checks have generated solutions.</p><nav class="on-page" aria-label="On this page"><p><strong>On this page</strong></p><ul><li><a href="#1-simple-explanation">1. Simple explanation</a></li><li><a href="#2-why-it-matters">2. Why it matters</a></li><li><a href="#3-theorem-or-key-result">3. Theorem or key result</a></li><li><a href="#4-assumptions">4. Assumptions</a></li><li><a href="#5-example">5. Example</a></li><li><a href="#6-worksheet-practice">6. Worksheet practice</a></li><li><a href="#7-midterm-practice">7. Midterm practice</a></li><li><a href="#8-assignment-problem-set-practice">8. Assignment / problem-set practice</a></li><li><a href="#9-quick-review">9. Quick review</a></li></ul></nav><h2 id="1-simple-explanation">1. Simple explanation</h2>
+<p>In <strong>Bertrand competition</strong>, firms choose prices, not quantities. With identical products, consumers buy from the lowest-price seller. So a firm that charges slightly less than its rival takes the whole market. This pushes the equilibrium price down to marginal cost. With <strong>differentiated products</strong>, a firm keeps some customers even when its price is higher, so it can set a markup. In <strong>monopolistic competition</strong>, many firms sell differentiated products and can enter freely.</p>
+<h2 id="2-why-it-matters">2. Why it matters</h2>
+<p>The Bertrand result shows that the strategic variable changes the outcome. It also shows that a market with only two firms can be competitive if the products are identical and firms set prices. Differentiated-product pricing is widely used in empirical industrial organization, for example to recover markups and to simulate mergers.</p>
+<h2 id="3-theorem-or-key-result">3. Theorem or key result</h2>
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Bertrand duopoly (Assumptions and demand)</span></div><p>Two firms sell a homogeneous good with marginal cost $c &gt; 0$ and no fixed costs. Either firm can meet all demand, and consumers buy from the cheapest firm (ties split equally). Market demand is $D(p) = \max\{\alpha - \beta p, 0\}$ with $\alpha &gt; \beta c$ and $\beta &gt; 0$.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Bertrand-Nash equilibrium</span></div><p>The unique pure-strategy equilibrium is $p_1^* = p_2^* = c$. Total sales are $Q^* = D(c) = \alpha - \beta c$, each firm sells $D(c)/2$, and both earn zero economic profit.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Why the equilibrium is unique</span></div><ul><li>No firm can earn negative profit in equilibrium, because it can set a high price and sell nothing.</li><li>If both prices are above $c$ and equal, either firm can undercut slightly and take the market.</li><li>If one firm charges $c$ and the other charges more, the lower-price firm can raise its price slightly and still capture demand.</li><li>So the only equilibrium is $p_1 = p_2 = c$.</li></ul></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Differentiated-product Bertrand first-order condition</span></div><p>For a single-product firm choosing its price, the first-order condition implies</p>
+<div class="math-block" tabindex="0">$$p_j - mc_j = -\frac{q_j(p)}{\partial q_j(p) / \partial p_j}.$$</div>
+<p>So the markup depends on the own-price elasticity of demand. Estimated demand therefore lets researchers recover markups and marginal costs.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Monopolistic competition (long run)</span></div><p>Each variety faces a downward-sloping demand. Firms set price where marginal revenue equals marginal cost in the short run. Because close substitutes can be produced at the same cost, positive long-run profit attracts entry. In long-run equilibrium every active firm earns zero profit.</p></div>
+<h2 id="4-assumptions">4. Assumptions</h2>
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Homogeneous products, identical costs, no capacity limits</span></div><p>These are the assumptions behind the Bertrand paradox. Relaxing any one of them, such as by differentiating the product or adding a capacity constraint, can sustain a positive markup.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Simultaneous price setting</span></div><p>Both firms set prices at the same time and each supplies all demand at its price.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Differentiated demand</span></div><p>The differentiated-product model assumes each firm's demand falls with its own price and rises with rivals' prices, and that demand for a variety is zero at a finite choke price.</p></div>
+<h2 id="5-example">5. Example</h2>
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 1: Undercutting (slides)</span></div><p>Market demand is $D(p) = 100 - p$, and both firms have marginal cost 10. Suppose both charge $p = 40$. Each sells 30 units and earns $\Pi_j = (40 - 10) \cdot 60/2 = 900$. If firm 1 cuts its price to 39, it serves the whole market, with $\Pi_1 = (39 - 10)(61) = 1769$. So $(40, 40)$ is not a Nash equilibrium. At $(10, 10)$, neither firm can profitably deviate.</p></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 2: Differentiated-product pricing (slides)</span></div><p>Two firms have demands $q_1 = 60 - 2p_1 + p_2$ and $q_2 = 60 - 2p_2 + p_1$, with constant marginal cost $c = 10$. Firm 1 maximizes $(p_1 - 10)(60 - 2p_1 + p_2)$. Its first-order condition is $80 - 4p_1 + p_2 = 0$, so $BR_1(p_2) = 20 + p_2/4$. By symmetry $p_1^* = p_2^* = 80/3$, each firm sells $100/3$, and each earns $\Pi^* = \dfrac{5000}{9}$. Differentiation keeps the price above marginal cost even with price competition.</p></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Concept check: Price competition (slides, generated solution)</span></div><div class="block-question"><p class="part-label">Question</p><p>Question: Two firms sell homogeneous products with identical marginal cost and no capacity constraints. Which change can allow a positive equilibrium markup? (1) More consumers enter the market. (2) Products become differentiated. (3) Firms can produce at any scale. (4) Consumers always buy from the cheaper seller.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><p>Answer 2. Differentiation means each firm keeps some demand even at a higher price, so it can charge above cost. More consumers (1) or any scale (3) does not change the undercutting incentive. Answer 4 describes the identical-product case that drives price to cost.</p></div></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Concept check: Cournot versus Bertrand (slides, worked example)</span></div><p>Suppose $p = 100 - Q$ and $c = 10$ with two identical firms. Under Cournot, $q_1 = q_2 = 30$, $p = 40$, and each earns 900. Under Bertrand, $p_1 = p_2 = 10$, $Q = 90$, and each earns 0. The strategic variable changes the outcome, even though demand and costs are the same.</p></div>
+<h2 id="6-worksheet-practice">6. Worksheet practice</h2>
+<div class="block block-ws"><div class="block-head"><span class="tag tag-ws">Worksheet</span> <span class="block-title">Worksheet 9, Problem 1: Cournot and Bertrand with identical firms</span></div><div class="block-question"><p class="part-label">Question</p><p>Consider two identical firms producing a homogeneous good. Market inverse demand is $p(Q) = 90 - Q$, $Q = q_1 + q_2$. Each firm has constant marginal cost $c = 30$ and no fixed costs. (a) Under simultaneous quantity choice, derive firm 1's best-response function. (b) Find the Cournot-Nash equilibrium quantities, price, and profit of each firm. (c) Under simultaneous price choice (lower price takes the market; equal prices split demand), find the Bertrand-Nash equilibrium prices, total output, and profit. Explain why neither firm wants to deviate. (d) Compare the two outcomes and explain why they differ.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p><strong>(a)</strong> $\pi_1 = (90 - q_1 - q_2 - 30) q_1 = (60 - q_1 - q_2) q_1$. The interior condition is $60 - 2q_1 - q_2 = 0$, so $BR_1(q_2) = \max\{0, (30 - q_2)/2\}$.</p>
+<p><strong>(b)</strong> By symmetry $q_1^* = q_2^* = q^*$, so $q^* = (30 - q^*)/2$, giving $q^* = 20$. Total output is $Q^* = 40$, price is $p^* = 50$, and each firm earns $\pi^* = (50 - 30)(20) = 400$.</p>
+<p><strong>(c)</strong> With identical products and identical constant costs, $p_1^* = p_2^* = c = 30$. Total demand is $90 - 30 = 60$, split equally, so each firm sells 30 and earns $(30 - 30)(30) = 0$. A higher price loses all customers and earns zero. A lower price sells below cost and loses money. So neither firm gains by deviating.</p>
+<p><strong>(d)</strong> Under Cournot, firms restrict output, so price is above cost and profits are positive. Under Bertrand, a firm that undercuts its rival takes the whole market, so price falls to marginal cost and profit is eliminated.</p>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th></th><th>Cournot</th><th>Bertrand</th></tr></thead><tbody><tr><td>Price</td><td>50</td><td>30</td></tr><tr><td>Total output</td><td>40</td><td>60</td></tr><tr><td>Profit per firm</td><td>400</td><td>0</td></tr></tbody></table></div></div></div>
+<h2 id="7-midterm-practice">7. Midterm practice</h2>
+<p>No midterm item in the provided files is labeled as Lecture 16 material.</p>
+<h2 id="8-assignment-problem-set-practice">8. Assignment / problem-set practice</h2>
+<p>Problem Set 4 (all four problems) is placed on the <a href="17-partial-equilibrium-4-welfare.html">Partial equilibrium 4</a> page.</p>
+<h2 id="9-quick-review">9. Quick review</h2>
+<ul><li><strong>Bertrand, identical products:</strong> $p = c$ and zero profit. Undercutting is always profitable above cost.</li><li><strong>Bertrand, differentiated products:</strong> $p - mc = -q/(\partial q/\partial p)$. Positive markups are possible.</li><li><strong>Cournot versus Bertrand:</strong> same demand and costs, different strategic variable, different outcome.</li><li><strong>Monopolistic competition:</strong> downward-sloping demand per variety. Free entry drives long-run profit to zero.</li><li><strong>Common mistake:</strong> assuming two firms always give a markup. With identical products and price competition, they do not.</li></ul><nav class="pager" aria-label="Previous and next topic"><a class="prev" href="15-partial-equilibrium-2-cournot.html"><span class="small">&larr; Previous</span><br>Partial equilibrium 2: Monopoly, Nash equilibrium and Cournot oligopoly</a><a class="all" href="../index.html#topics">Back to topic list</a><a class="next" href="17-partial-equilibrium-4-welfare.html"><span class="small">Next &rarr;</span><br>Partial equilibrium 4: Welfare, compensating variation and efficiency</a></nav></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../index.html">Back to course home</a> &middot; <a href="../index.html#topics">Back to topic list</a></p>
+    <p class="small">Built from ECON 6013 (Fall 2026, Dr. Minhae Kim) course files. Study aid only; the lecture notes, exams and problem sets are the official sources.</p>
+  </div>
+</footer>
+</body>
+</html>

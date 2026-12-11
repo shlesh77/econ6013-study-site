@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theory of the firm 1: Production technology, substitution and returns to scale | ECON 6013 Study Guide</title>
+<meta name="description" content="Production functions, marginal products and the MRTS, separability, the elasticity of substitution and the CES form, homogeneous functions, and returns to scale.">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  chtml: { scale: 1, displayAlign: "left", displayIndent: "0" },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script defer src="../assets/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">ECON 6013 Study Guide</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#topics">All topics</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap topic"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="../index.html#topics">Topics</a> &rsaquo; <span>Theory of the firm</span></nav><p class="kicker">Theory of the firm &middot; Lecture 11 (slides and handout); Jehle and Reny Ch. 3.1 to 3.2</p><h1>Theory of the firm 1: Production technology, substitution and returns to scale</h1><p class="source-note"><strong>Source note:</strong> Lecture 11 slides (Econ 6013 AU26). Worksheet 6 (Problem 1, CES) and Worksheet 7 (the consumer and producer comparison table, and Problem 2) are placed here. The concept checks in the slides have generated solutions.</p><nav class="on-page" aria-label="On this page"><p><strong>On this page</strong></p><ul><li><a href="#1-simple-explanation">1. Simple explanation</a></li><li><a href="#2-why-it-matters">2. Why it matters</a></li><li><a href="#3-theorem-or-key-result">3. Theorem or key result</a></li><li><a href="#4-assumptions">4. Assumptions</a></li><li><a href="#5-example">5. Example</a></li><li><a href="#6-worksheet-practice">6. Worksheet practice</a></li><li><a href="#8-assignment-problem-set-practice">8. Assignment / problem-set practice</a></li><li><a href="#9-quick-review">9. Quick review</a></li></ul></nav><h2 id="1-simple-explanation">1. Simple explanation</h2>
+<p>A firm turns inputs into output. Its <strong>technology</strong> says which input combinations are feasible. For a single output, a <strong>production function</strong> $y = f(x)$ gives the largest output that can be made from the input vector $x = (x_1, \dots, x_n)$. It describes what is technically possible, before any input or output prices are considered.</p>
+<p>Three ideas describe how inputs fit together:</p>
+<ul><li>The <strong>marginal product</strong> of input $i$ is $MP_i = \partial f / \partial x_i = f_i(x)$. It is how much output rises when input $i$ rises by a small amount, holding the other inputs fixed.</li><li>An <strong>isoquant</strong> $Q(y) = \{x : f(x) = y\}$ is the set of input bundles that give the same output. It plays the role of an indifference curve.</li><li>The <strong>marginal rate of technical substitution</strong> $MRTS_{12}$ is the rate at which input 2 can be exchanged for input 1 while output is held fixed. It is the absolute slope of the isoquant.</li></ul>
+<h2 id="2-why-it-matters">2. Why it matters</h2>
+<p>The firm chooses inputs to produce output at the lowest cost, or to maximize profit. Both decisions depend on how easily inputs can replace each other (the MRTS and the elasticity of substitution), and on how output changes when all inputs grow together (returns to scale).</p>
+<h2 id="3-theorem-or-key-result">3. Theorem or key result</h2>
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Assumption 3.1 (properties of the production function)</span></div><p>$f : \mathbb{R}^n_+ \to \mathbb{R}_+$ is continuous, strictly increasing, and strictly quasiconcave on $\mathbb{R}^n_+$, with $f(0) = 0$. Strict quasiconcavity means that for $x \neq z$ and $t \in (0,1)$, $f(tx + (1-t)z) &gt; \min\{f(x), f(z)\}$.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">MRTS in the two-input case</span></div><p>Along an isoquant $f(x_1, x_2) = \bar{y}$, we have $f_1 \, dx_1 + f_2 \, dx_2 = 0$. So</p>
+<div class="math-block" tabindex="0">$$MRTS_{12} = -\frac{dx_2}{dx_1}\bigg|_{f = \bar{y}} = \frac{f_1(x)}{f_2(x)} = \frac{MP_1}{MP_2}.$$</div></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Weak and strong separability (Definition 3.1)</span></div><p>Partition the inputs into groups $N_1, \dots, N_S$.</p>
+<ul><li>The production function is <strong>weakly separable</strong> if the MRTS between any two inputs in the same group does not depend on inputs in other groups: $\partial (f_i / f_j) / \partial x_k = 0$ for $i, j \in N_s$ and $k \notin N_s$.</li><li>It is <strong>strongly separable</strong> if the MRTS between inputs in any two groups does not depend on inputs outside those two groups.</li></ul>
+<p>Strong separability imposes more restrictions than weak separability.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Elasticity of substitution (Definition 3.2)</span></div><p>With $r = x_j / x_i$, holding output and other inputs constant,</p>
+<div class="math-block" tabindex="0">$$\sigma_{ij} = \frac{d \ln r}{d \ln MRTS_{ij}}.$$</div>
+<p>Perfect substitutes have $\sigma \to \infty$. Perfect complements have $\sigma = 0$. Intermediate substitutability has $0 &lt; \sigma &lt; \infty$. The elasticity is unit-free, unlike the MRTS.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">CES technology</span></div><p>For $y = (x_1^{\rho} + x_2^{\rho})^{1/\rho}$ with $\rho &lt; 1$ and $\rho \neq 0$, $MRTS_{12} = (x_2 / x_1)^{1-\rho}$ and</p>
+<div class="math-block" tabindex="0">$$\sigma = \frac{1}{1 - \rho}.$$</div>
+<p>The elasticity is the same at every input bundle. As $\rho \to 1$, the inputs are perfect substitutes. As $\rho \to 0$, the function becomes Cobb-Douglas. As $\rho \to -\infty$, it becomes perfect complements, $f \to \min_i x_i$.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Homogeneous production functions are concave (Theorem 3.1, Shephard)</span></div><p>If $f$ satisfies Assumption 3.1 and is homogeneous of degree $\alpha \in (0, 1]$, then $f$ is a concave function of $x$. Homogeneity alone does not give concavity; quasiconcavity is also used.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Returns to scale (Definitions 3.3 and 3.4)</span></div><ul><li><strong>Global:</strong> constant returns if $f(tx) = t f(x)$; increasing if $f(tx) &gt; t f(x)$ for $t &gt; 1$; decreasing if $f(tx) &lt; t f(x)$ for $t &gt; 1$.</li><li><strong>Local elasticity of scale</strong> at $x$: $\mu(x) = \dfrac{\sum_i f_i(x) x_i}{f(x)} = \sum_i \mu_i(x)$, where $\mu_i = \dfrac{MP_i}{AP_i} = \dfrac{f_i x_i}{f}$ is the output elasticity of input $i$. Locally constant, increasing or decreasing returns hold when $\mu = 1$, $\mu &gt; 1$ or $\mu &lt; 1$.</li></ul></div>
+<h2 id="4-assumptions">4. Assumptions</h2>
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Continuity and strict monotonicity</span></div><p>Continuity means small input changes give small output changes. Strict monotonicity means more of any input gives more output. Together they make isoquants downward sloping.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Strict quasiconcavity</span></div><p>This gives the convex shape of the isoquants and a well-behaved MRTS. It is needed for the cost-minimizing input bundle to be unique.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Homogeneity of degree $\alpha \in (0,1]$</span></div><p>This is what makes Shephard's theorem deliver concavity. The degree restriction is what the theorem needs.</p></div>
+<h2 id="5-example">5. Example</h2>
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 1: MRTS and elasticity at an input bundle (concept check from the slides, generated solution)</span></div><div class="block-question"><p class="part-label">Question</p><p>Consider $f(x_1, x_2) = \sqrt{x_1 x_2}$ at $(x_1, x_2) = (4, 9)$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><ol><li>$MP_1 = \tfrac{1}{2}\sqrt{x_2/x_1} = \tfrac{1}{2}\sqrt{9/4} = \tfrac{1}{2}(1.5) = 0.75$, and $MP_2 = \tfrac{1}{2}\sqrt{x_1/x_2} = \tfrac{1}{2}\cdot\tfrac{2}{3} = \tfrac{1}{3}$.</li><li>$MRTS_{12} = MP_1 / MP_2 = 0.75 / (1/3) = 2.25$. This equals $x_2 / x_1 = 9/4$, as expected for this Cobb-Douglas form.</li><li>To keep output constant, a small increase in $x_1$ of $\Delta x_1$ requires a reduction in $x_2$ of about $2.25\,\Delta x_1$.</li></ol></div></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 2: Elasticity of substitution in the CES form (concept check from the slides, generated solution)</span></div><div class="block-question"><p class="part-label">Question</p><p>Consider the CES function $f(x_1, x_2) = (x_1^{\rho} + x_2^{\rho})^{1/\rho}$ with $\sigma = 1/(1-\rho)$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><ol><li>For $\rho = \tfrac{1}{2}$: $\sigma = \dfrac{1}{1 - 1/2} = 2$.</li><li>For $\rho = -1$: $\sigma = \dfrac{1}{1 - (-1)} = \dfrac{1}{2}$.</li><li>The inputs are more easily substituted when $\sigma$ is larger. So the case $\rho = 1/2$ (with $\sigma = 2$) has easier substitution.</li></ol></div></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 3: Returns to scale (concept check from the slides, generated solution)</span></div><div class="block-question"><p class="part-label">Question</p><p>Consider $f(x_1, x_2) = x_1^{1/2} x_2^{1/4}$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><ol><li>$f(tx_1, tx_2) = (t x_1)^{1/2} (t x_2)^{1/4} = t^{3/4} f(x_1, x_2)$.</li><li>Since $t^{3/4} &lt; t$ for $t &gt; 1$, the technology has <strong>decreasing returns to scale</strong>.</li><li>The output elasticities are $\mu_1 = \tfrac{1}{2}$ and $\mu_2 = \tfrac{1}{4}$, so $\mu(x) = \mu_1 + \mu_2 = \tfrac{3}{4}$. This is less than 1, which confirms decreasing returns.</li></ol></div></div>
+<h2 id="6-worksheet-practice">6. Worksheet practice</h2>
+<div class="block block-ws"><div class="block-head"><span class="tag tag-ws">Worksheet</span> <span class="block-title">Worksheet 6, Problem 1: CES production, MRTS and elasticity of substitution</span></div><div class="block-question"><p class="part-label">Question</p><p>Consider $f(x_1, x_2) = (2 x_1^{\rho} + x_2^{\rho})^{1/\rho}$, $\rho &lt; 1$, $\rho \neq 0$. (a) Derive $MRTS_{12}$. (b) Derive the elasticity of substitution. (c) Compare substitutability when $\rho = 1/4$ and $\rho = -2$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p><strong>(a)</strong> The marginal products are</p>
+<div class="math-block" tabindex="0">$$f_1 = 2 x_1^{\rho - 1} (2x_1^{\rho} + x_2^{\rho})^{1/\rho - 1}, \qquad f_2 = x_2^{\rho - 1} (2x_1^{\rho} + x_2^{\rho})^{1/\rho - 1}.$$</div>
+<p>So $MRTS_{12} = \dfrac{f_1}{f_2} = 2 \left(\dfrac{x_2}{x_1}\right)^{1-\rho}$.</p>
+<p><strong>(b)</strong> Let $r = x_2 / x_1$, so $MRTS_{12} = 2 r^{1-\rho}$. Then $\ln MRTS_{12} = \ln 2 + (1-\rho) \ln r$, so $\dfrac{d \ln MRTS_{12}}{d \ln r} = 1 - \rho$. The elasticity of substitution is $\sigma = \dfrac{d \ln r}{d \ln MRTS_{12}} = \dfrac{1}{1-\rho}$.</p>
+<p><strong>(c)</strong> For $\rho = 1/4$: $\sigma = \dfrac{1}{1 - 1/4} = \dfrac{4}{3}$. For $\rho = -2$: $\sigma = \dfrac{1}{1 - (-2)} = \dfrac{1}{3}$. Since $\dfrac{4}{3} &gt; \dfrac{1}{3}$, the inputs are **more easily substituted when $\rho = 1/4$**.</p></div></div>
+
+<div class="block block-ws"><div class="block-head"><span class="tag tag-ws">Worksheet</span> <span class="block-title">Worksheet 7, Problem 1: Consumer theory and producer theory side by side</span></div><div class="block-question"><p class="part-label">Question</p><p>The table compares consumer theory and producer theory in the two-good and two-input cases. Fill in the blanks.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><div class="table-wrap" tabindex="0"><table><thead><tr><th>Consumer theory</th><th>Producer theory</th></tr></thead><tbody><tr><td>Utility maximization</td><td>Cost minimization (profit maximization)</td></tr><tr><td>Utility function</td><td>Production function</td></tr><tr><td>Goods $x_1$ and $x_2$</td><td>Inputs $x_1$ and $x_2$</td></tr><tr><td>Marginal utility</td><td>Marginal product</td></tr><tr><td>Indifference curve</td><td>Isoquant</td></tr><tr><td>$MRS_{12}$</td><td>$MRTS_{12}$</td></tr><tr><td>The absolute value of the slope of the indifference curve, $MRS_{12} = MU_1 / MU_2$</td><td>The absolute value of the slope of the isoquant curve, $MRTS_{12} = MP_1 / MP_2$</td></tr><tr><td>Budget constraint $p_1 x_1 + p_2 x_2 = y$</td><td>Isocost $w_1 x_1 + w_2 x_2 = c$</td></tr><tr><td>Expenditure function</td><td>Cost function</td></tr></tbody></table></div></div></div>
+
+<div class="block block-ws"><div class="block-head"><span class="tag tag-ws">Worksheet</span> <span class="block-title">Worksheet 7, Problem 2: Conditional input demands from a cost function</span></div><div class="block-question"><p class="part-label">Question</p><p>Find the conditional input demand functions for each input and the corresponding production function for the cost function $c(w, y) = y(w_1 + w_2)$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p>By Shephard's lemma, $x_1(w, y) = \partial c / \partial w_1 = y$ and $x_2(w, y) = \partial c / \partial w_2 = y$. A given output $y$ needs both inputs in equal amounts. So the production function is $y = \min\{x_1, x_2\}$, a Leontief technology.</p></div></div>
+<h2 id="8-assignment-problem-set-practice">8. Assignment / problem-set practice</h2>
+<p>Problem Set 3 covers chapter 3 (theory of the firm). It is placed on the <a href="13-theory-of-firm-3-competitive-firm.html">Theory of the firm 3</a> page.</p>
+<h2 id="9-quick-review">9. Quick review</h2>
+<ul><li>$MRTS_{12} = MP_1 / MP_2$. Along an isoquant, $f_1 dx_1 + f_2 dx_2 = 0$.</li><li><strong>Elasticity of substitution</strong> $\sigma = d\ln r / d\ln MRTS$. For CES, $\sigma = 1/(1-\rho)$.</li><li><strong>Shephard:</strong> homogeneous (degree in $(0,1]$), strictly quasiconcave $\Rightarrow$ concave.</li><li><strong>Local returns to scale:</strong> $\mu = \sum_i f_i x_i / f$. $\mu &gt; 1$ increasing, $\mu = 1$ constant, $\mu &lt; 1$ decreasing.</li><li><strong>Common mistake:</strong> deciding returns to scale from the exponents of one input. Check the sum of all exponents, $\sum_i \mu_i$.</li></ul><nav class="pager" aria-label="Previous and next topic"><a class="prev" href="10-topics-consumer-4-uncertainty.html"><span class="small">&larr; Previous</span><br>Topics in consumer theory 4: Risk aversion, certainty equivalents and insurance</a><a class="all" href="../index.html#topics">Back to topic list</a><a class="next" href="12-theory-of-firm-2-cost.html"><span class="small">Next &rarr;</span><br>Theory of the firm 2: Cost minimization, cost functions and duality</a></nav></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../index.html">Back to course home</a> &middot; <a href="../index.html#topics">Back to topic list</a></p>
+    <p class="small">Built from ECON 6013 (Fall 2026, Dr. Minhae Kim) course files. Study aid only; the lecture notes, exams and problem sets are the official sources.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math tools 1: Functions, derivatives, optimization | ECON 6013 Study Guide</title>
+<meta name="description" content="Functions, level sets, homogeneity, Euler&#x27;s theorem, derivatives and Hessians, and the Lagrange and Kuhn-Tucker conditions.">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  chtml: { scale: 1, displayAlign: "left", displayIndent: "0" },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script defer src="../assets/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">ECON 6013 Study Guide</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#topics">All topics</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap topic"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="../index.html#topics">Topics</a> &rsaquo; <span>Mathematical tools</span></nav><p class="kicker">Mathematical tools &middot; Lecture 01 (slides and handout)</p><h1>Math tools 1: Functions, derivatives, optimization</h1><p class="source-note"><strong>Source note:</strong> Lecture 01 slides and handout (Econ 6013 AU26). Theorem numbers (A1.19, A2.1 to A2.20) follow the course slides. No worksheet, midterm or problem-set item targets this lecture directly; the Lagrange and Kuhn-Tucker method is used in the consumer-theory pages (for example Midterm 1, Problem 1).</p><nav class="on-page" aria-label="On this page"><p><strong>On this page</strong></p><ul><li><a href="#1-simple-explanation">1. Simple explanation</a></li><li><a href="#2-why-it-matters">2. Why it matters</a></li><li><a href="#3-theorem-or-key-result">3. Theorem or key result</a></li><li><a href="#4-assumptions">4. Assumptions</a></li><li><a href="#5-example">5. Example</a></li><li><a href="#9-quick-review">9. Quick review</a></li></ul></nav><h2 id="1-simple-explanation">1. Simple explanation</h2>
+<p>Economics uses <strong>functions</strong> to describe almost every object in a model. A function takes an input and gives exactly one output. Some examples from the slides:</p>
+<ul><li><strong>Utility</strong> $u(x)$: how happy a bundle $x$ makes the consumer.</li><li><strong>Production</strong> $f(x)$: how much output inputs $x$ produce.</li><li><strong>Demand</strong> $x(p, m)$: how much the consumer buys at prices $p$ and income $m$.</li><li><strong>Cost</strong> $c(w, q)$: the cheapest way to produce $q$ at input prices $w$.</li></ul>
+<p>A function is written $f : D \to R$. The symbol $D$ is the <strong>domain</strong> (the set of allowed inputs) and $R$ is the <strong>range</strong> (the set where outputs live). Many economic functions take a vector as input, so $u : \mathbb{R}^L_+ \to \mathbb{R}$ means "takes a list of $L$ non-negative quantities and returns one number."</p>
+<h2 id="2-why-it-matters">2. Why it matters</h2>
+<p>Economic questions are always of the same kind: *Which choice is best? Does an equilibrium exist? Is it unique? How do decisions change when prices change?* Functions give the language for these questions. Derivatives then tell us how the outcome changes, and optimization tells us which choice is best.</p>
+<h2 id="3-theorem-or-key-result">3. Theorem or key result</h2>
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Level sets, images and graphs (definitions A1.19 and slide definitions)</span></div><ul><li><strong>Level set</strong> of $f$ at value $c$: $L(c) = \{x : f(x) = c\}$. This is the set of inputs that give exactly the same output. For utility it is an <strong>indifference curve</strong>; for production it is an <strong>isoquant</strong>; for cost it is an <strong>isocost</strong> line.</li><li><strong>Image</strong> of $f$: $I = \{y : y = f(x) \text{ for some } x \in D\}$. It is the set of outputs that are actually reached.</li><li><strong>Inverse image</strong> of a set $S$: $f^{-1}(S) = \{x : x \in D,\ f(x) \in S\}$.</li><li><strong>Graph</strong> of $f$: $G = \{(x, y) : x \in D,\ y = f(x)\}$.</li></ul></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Homogeneous function (definition A2.2)</span></div><p>A function $f(x)$ is **homogeneous of degree $k$** if</p>
+<div class="math-block" tabindex="0">$$f(tx) = t^{k} f(x) \quad \text{for all } t &gt; 0.$$</div>
+<p>A Cobb-Douglas function $f(x_1, x_2) = A x_1^{\alpha} x_2^{\beta}$ with $A, \alpha, \beta &gt; 0$ is an example.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Euler's theorem (theorem A2.7)</span></div><p>$f(x)$ is homogeneous of degree $k$ <strong>if and only if</strong></p>
+<div class="math-block" tabindex="0">$$k f(x) = \sum_{i=1}^{n} \frac{\partial f(x)}{\partial x_i}\, x_i \quad \text{for all } x.$$</div></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Necessary conditions for an interior optimum, one variable (theorem A2.8)</span></div><p>Let $f(x)$ be twice continuously differentiable with one variable. If $f$ reaches a local interior maximum at $x^*$, then</p>
+<div class="math-block" tabindex="0">$$f'(x^*) = 0 \ \text{(FONC)} \qquad \text{and} \qquad f''(x^*) \le 0 \ \text{(SONC)}.$$</div>
+<p>For a local interior minimum at $\tilde{x}$: $f'(\tilde{x}) = 0$ and $f''(\tilde{x}) \ge 0$.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Lagrange's theorem (theorem A2.16)</span></div><p>Let $f$ and $g_j$, $j = 1, \dots, m$, be continuously differentiable. Let $x^*$ be an interior optimum of $f$ subject to $g_j(x) = 0$. If the gradients $\nabla g_j(x^*)$ are linearly independent, there are unique numbers $\lambda_j^*$ such that</p>
+<div class="math-block" tabindex="0">$$\frac{\partial L}{\partial x_i} = \frac{\partial f(x^*)}{\partial x_i} - \sum_{j=1}^{m} \lambda_j^* \frac{\partial g_j(x^*)}{\partial x_i} = 0, \qquad i = 1, \dots, n.$$</div></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Kuhn-Tucker conditions (theorem A2.20)</span></div><p>Let $x^*$ maximize $f(x)$ subject to $g_j(x) \le 0$, $j = 1, \dots, m$. If the gradients of the <strong>binding</strong> constraints at $x^*$ are linearly independent, there is a unique $\lambda^* \in \mathbb{R}^m$ such that</p>
+<div class="math-block" tabindex="0">$$\frac{\partial f(x^*)}{\partial x_i} - \sum_{j=1}^{m} \lambda_j^* \frac{\partial g_j(x^*)}{\partial x_i} = 0, \quad \lambda_j^* \ge 0, \quad g_j(x^*) \le 0, \quad \lambda_j^* g_j(x^*) = 0.$$</div></div>
+<h2 id="4-assumptions">4. Assumptions</h2>
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Continuously differentiable functions</span></div><p>The derivative results need $f$ to have derivatives. Theorem A2.8 asks for a <strong>twice continuously differentiable</strong> function. Theorem A2.16 asks for <strong>continuously differentiable</strong> functions.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Interior point</span></div><p>Theorems A2.8 and A2.16 apply at an <strong>interior</strong> point $x^*$ of the domain. At a boundary point the FONC $\nabla f = 0$ may fail. This is why the Kuhn-Tucker conditions are needed for constraints such as $x_i \ge 0$.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Linear independence of constraint gradients</span></div><p>The gradients of the constraints that bind at the optimum must be linearly independent. This is a <strong>constraint qualification</strong>. It makes the multipliers $\lambda$ unique. Simply put: no binding constraint can be written as a combination of the others.</p></div>
+<h2 id="5-example">5. Example</h2>
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 1: Utility maximization with a log utility (class example, solved step by step)</span></div><p>The class slides set up this problem:</p>
+<div class="math-block" tabindex="0">$$\max_{x_1, x_2} \ u(x_1, x_2) = \ln x_1 + \ln x_2 \quad \text{s.t.} \quad p_1 x_1 + p_2 x_2 \le m.$$</div>
+<p><strong>Step 1: Lagrangian.</strong> Write the constraint as $m - p_1 x_1 - p_2 x_2 \ge 0$ and build</p>
+<div class="math-block" tabindex="0">$$\mathcal{L} = \ln x_1 + \ln x_2 + \lambda (m - p_1 x_1 - p_2 x_2).$$</div>
+<p><strong>Step 2: Kuhn-Tucker conditions.</strong> These are the slide conditions:</p>
+<div class="math-block" tabindex="0">$$\frac{1}{x_1} - \lambda p_1 = 0, \qquad \frac{1}{x_2} - \lambda p_2 = 0 \quad \text{(stationarity: no small feasible change raises utility)}$$</div>
+<div class="math-block" tabindex="0">$$p_1 x_1 + p_2 x_2 \le m \quad \text{(primal feasibility)}, \qquad \lambda \ge 0 \quad \text{(dual feasibility)}, \qquad \lambda (m - p_1 x_1 - p_2 x_2) = 0 \quad \text{(complementary slackness)}.$$</div>
+<p><strong>Step 3: Solve.</strong> Utility is increasing, so the budget is spent and $\lambda &gt; 0$. Then complementary slackness gives $p_1 x_1 + p_2 x_2 = m$. From stationarity, $x_1 = \dfrac{1}{\lambda p_1}$ and $x_2 = \dfrac{1}{\lambda p_2}$. Put these into the budget:</p>
+<div class="math-block" tabindex="0">$$p_1 \cdot \frac{1}{\lambda p_1} + p_2 \cdot \frac{1}{\lambda p_2} = \frac{2}{\lambda} = m \quad \Rightarrow \quad \lambda = \frac{2}{m}.$$</div>
+<p><strong>Step 4: Answer.</strong></p>
+<div class="math-block" tabindex="0">$$x_1^* = \frac{m}{2 p_1}, \qquad x_2^* = \frac{m}{2 p_2}, \qquad \lambda^* = \frac{2}{m}.$$</div>
+<p>Each good receives half of income. The multiplier $\lambda^* = 2/m$ is the value of one more dollar of income.</p></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 2: Euler's theorem check (class example)</span></div><p>For the Cobb-Douglas production $f(x_1, x_2) = A x_1^{\alpha} x_2^{\beta}$, the slides note that $\alpha + \beta = 1$ makes $f$ homogeneous of degree 1. Euler's theorem then says $f(x) = \sum_i \frac{\partial f}{\partial x_i} x_i$: output is exactly paid out to the inputs at their marginal products.</p></div>
+<h2 id="9-quick-review">9. Quick review</h2>
+<ul><li>A <strong>function</strong> maps each input to exactly one output: $f : D \to R$.</li><li><strong>Level set</strong> $=$ indifference curve (utility), isoquant (production), isocost (cost).</li><li><strong>FONC</strong> at an interior optimum: gradient $= 0$. <strong>SONC</strong> (max): Hessian $\preceq 0$.</li><li><strong>Euler:</strong> if $f$ is homogeneous of degree $k$, then $k f = \sum_i f_i x_i$.</li><li><strong>Kuhn-Tucker:</strong> stationarity, primal feasibility, dual feasibility $\lambda \ge 0$, and $\lambda g = 0$ (complementary slackness).</li><li><strong>Common mistake:</strong> giving a slack constraint a positive multiplier. If $g_j &lt; 0$ at the optimum, then $\lambda_j = 0$.</li><li><strong>Multiplier meaning:</strong> $\lambda = \partial V / \partial b$, the value of relaxing the constraint by one unit.</li></ul><nav class="pager" aria-label="Previous and next topic"><span></span><a class="all" href="../index.html#topics">Back to topic list</a><a class="next" href="02-math-topology-convexity-fixed-points.html"><span class="small">Next &rarr;</span><br>Math tools 2: Topology, convexity and fixed points</a></nav></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../index.html">Back to course home</a> &middot; <a href="../index.html#topics">Back to topic list</a></p>
+    <p class="small">Built from ECON 6013 (Fall 2026, Dr. Minhae Kim) course files. Study aid only; the lecture notes, exams and problem sets are the official sources.</p>
+  </div>
+</footer>
+</body>
+</html>

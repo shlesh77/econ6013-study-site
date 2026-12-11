@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topics in consumer theory 3: Choice under uncertainty and expected utility | ECON 6013 Study Guide</title>
+<meta name="description" content="Gambles, compound gambles, the axioms G1 to G6 on preferences over gambles, the expected utility property, and how a von Neumann-Morgenstern utility function is constructed.">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  chtml: { scale: 1, displayAlign: "left", displayIndent: "0" },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script defer src="../assets/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">ECON 6013 Study Guide</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#topics">All topics</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap topic"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="../index.html#topics">Topics</a> &rsaquo; <span>Topics in consumer theory</span></nav><p class="kicker">Topics in consumer theory &middot; Lecture 09 (slides and handout); Jehle and Reny Ch. 2.4</p><h1>Topics in consumer theory 3: Choice under uncertainty and expected utility</h1><p class="source-note"><strong>Source note:</strong> Lecture 09 slides (Econ 6013 AU26). No worksheet, midterm or problem-set item in the provided files is labeled as Lecture 09 material; the uncertainty items are on the next two pages. The concept checks use the slide answers where given and generated solutions where not.</p><nav class="on-page" aria-label="On this page"><p><strong>On this page</strong></p><ul><li><a href="#1-simple-explanation">1. Simple explanation</a></li><li><a href="#2-why-it-matters">2. Why it matters</a></li><li><a href="#3-theorem-or-key-result">3. Theorem or key result</a></li><li><a href="#4-assumptions">4. Assumptions</a></li><li><a href="#5-example">5. Example</a></li><li><a href="#8-assignment-problem-set-practice">8. Assignment / problem-set practice</a></li><li><a href="#9-quick-review">9. Quick review</a></li></ul></nav><h2 id="1-simple-explanation">1. Simple explanation</h2>
+<p>Until now, a consumer chose a bundle and knew exactly what it would deliver. Many choices are not like that. An investment has an uncertain return, insurance covers an uncertain loss, and a car purchase involves an uncertain future repair bill. The consumer then chooses among <strong>gambles</strong> (also called lotteries).</p>
+<ul><li>An <strong>outcome</strong> $a_i$ is a prize with no uncertainty, for example $\$1$ or $-\$1$.</li><li>A <strong>simple gamble</strong> $(p_1 \circ a_1, \dots, p_n \circ a_n)$ gives outcome $a_i$ with probability $p_i \ge 0$, where $\sum_i p_i = 1$. Outcomes with probability zero are dropped.</li><li>A <strong>compound gamble</strong> is a gamble whose prizes are themselves gambles. For example: with probability $1/2$ play $(1/2 \circ \$1, 1/2 \circ \$0.75)$, and with probability $1/2$ roll a die for a prize.</li></ul>
+<p>What matters in the end is only the <strong>probability of each final outcome</strong>. A compound gamble can always be reduced to a simple gamble with the same final probabilities.</p>
+<h2 id="2-why-it-matters">2. Why it matters</h2>
+<p>If we can write preferences over gambles as an average of the utility of each outcome, then the consumer's choices under risk can be computed. This is the <strong>expected utility</strong> model. It is the workhorse for insurance, investment and risk analysis. The next pages use it to define risk aversion.</p>
+<h2 id="3-theorem-or-key-result">3. Theorem or key result</h2>
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Expected utility representation (Theorem 2.7)</span></div><p>If preferences $\succsim$ over gambles satisfy axioms G1 to G6, there is a utility function $U : G \to \mathbb{R}$ with the <strong>expected utility property</strong>. For any two gambles $g, g'$,</p>
+<div class="math-block" tabindex="0">$$g \succsim g' \iff U(g) \ge U(g'), \qquad \text{where} \qquad U(g) = \sum_{i=1}^{n} p_i\, u(a_i)$$</div>
+<p>for the simple gamble $(p_1 \circ a_1, \dots, p_n \circ a_n)$ induced by $g$.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Expected utility property (Definition 2.3)</span></div><p>A utility function $u : G \to \mathbb{R}$ has the expected utility property if, for every gamble $g$, $u(g) = \sum_i p_i u(a_i)$ with $p_i$ the final probabilities of $g$. So $u$ is fixed on all of $G$ by its values on the finite set of outcomes $A$.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Constructing a VNM utility function</span></div><p>For each outcome $a_i$, find the probability $\alpha_i \in [0, 1]$ that makes the consumer indifferent between $a_i$ and the gamble $(\alpha_i \circ a_1, (1 - \alpha_i) \circ a_n)$. Normalize $u(a_1) = 1$ and $u(a_n) = 0$, and set $u(a_i) = \alpha_i$.</p></div>
+<h2 id="4-assumptions">4. Assumptions</h2>
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Axioms G1 and G2 (rational preferences over gambles)</span></div><p><strong>G1, completeness:</strong> any two gambles can be compared. <strong>G2, transitivity:</strong> if $g \succsim g'$ and $g' \succsim g''$, then $g \succsim g''$.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Axiom G3, continuity</span></div><p>Every gamble $g$ is indifferent to some gamble between the best and worst outcomes: $g \sim (\alpha \circ a_1, (1-\alpha) \circ a_n)$ for some $\alpha \in [0,1]$. This is what makes the construction of $u(a_i)$ possible.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Axiom G4, monotonicity</span></div><p>$(\alpha \circ a_1, (1-\alpha) \circ a_n) \succsim (\beta \circ a_1, (1-\beta) \circ a_n)$ if and only if $\alpha \ge \beta$. Higher chance of the best outcome is better. This also rules out indifference among all outcomes, so $a_1 \succ a_n$.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Axiom G5, substitution</span></div><p>If $h_i \sim g_i$ for every $i$, then the gamble built from the $h_i$ with the same probabilities is indifferent to the gamble built from the $g_i$. Equally good prizes can be swapped inside a bigger gamble without changing the ranking.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Axiom G6, reduction to simple gambles</span></div><p>Only the probabilities of final outcomes matter. A compound gamble is indifferent to the simple gamble that gives the same final probabilities. For example, $a_1$ with probability $\alpha$, or with probability $1 - \alpha$ a second gamble $a_1$ with probability $\beta$ and $a_2$ otherwise, has overall probability $\alpha + (1-\alpha)\beta$ of $a_1$.</p></div>
+<h2 id="5-example">5. Example</h2>
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 1: Reducing a compound gamble (concept check from the slides)</span></div><p>With probability $1/2$ you receive $\$10$. With probability $1/2$ you play a second gamble $(1/4 \circ \$10, 3/4 \circ \$0)$. What simple gamble gives the same final probabilities?</p>
+<p><strong>Solution (from the slides).</strong> $P(\$10) = \tfrac{1}{2} + \tfrac{1}{2} \cdot \tfrac{1}{4} = \tfrac{5}{8}$ and $P(\$0) = \tfrac{1}{2} \cdot \tfrac{3}{4} = \tfrac{3}{8}$. So the gamble reduces to $(5/8 \circ \$10,\ 3/8 \circ \$0)$.</p></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 2: Choosing between two gambles with a VNM utility (concept check from the slides, generated solution)</span></div><div class="block-question"><p class="part-label">Question</p><p>Suppose $u(\$10) = 1$, $u(\$4) = 0.6$ and $u(-\$2) = 0$. Compare</p>
+<ul><li>$g_1 = (0.2 \circ \$4,\ 0.8 \circ \$10)$, and</li><li>$g_2 = (0.07 \circ -\$2,\ 0.03 \circ \$4,\ 0.9 \circ \$10).$</li></ul></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><p>Use expected utility $U(g) = \sum_i p_i u(a_i)$:</p>
+<ul><li>$U(g_1) = 0.2 \times 0.6 + 0.8 \times 1 = 0.12 + 0.80 = 0.92$.</li><li>$U(g_2) = 0.07 \times 0 + 0.03 \times 0.6 + 0.9 \times 1 = 0 + 0.018 + 0.90 = 0.918$.</li></ul>
+<p>Since $0.92 &gt; 0.918$, **$g_1$ is preferred**, although the gap is small.</p></div></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 3: A preview of risk aversion (slide example)</span></div><p>Suppose the consumer is indifferent between $\$4$ for sure and the gamble $(0.6 \circ \$10, 0.4 \circ -\$2)$. The expected monetary payoff of the gamble is $0.6(10) + 0.4(-2) = 5.2$, which is larger than $4$. Taking $\$4$ for sure over an average payoff of $\$5.20$ is a sign of <strong>risk aversion</strong>. The next pages make this precise.</p></div>
+<h2 id="8-assignment-problem-set-practice">8. Assignment / problem-set practice</h2>
+<div class="block block-ps"><div class="block-head"><span class="tag tag-ps">Assignment / Problem Set</span> <span class="block-title">Problem Set 2, Problem 4: A compound card-and-dice gamble, expected utility and risk attitude</span></div><div class="block-question"><p class="part-label">Question</p><p>You draw one card from a standard deck. If the card is a spade, a fair coin is tossed: you win &#36;1 on heads and lose &#36;1 on tails. If the card is a heart, diamond or club, a fair die is rolled: you win &#36;1 on 1 or 2, and lose &#36;1 on 3, 4, 5 or 6.</p>
+<p>(a) Reduce the compound gamble to a simple gamble by calculating the overall probability of winning &#36;1 and of losing &#36;1. (b) Calculate the expected monetary payoff. Is the gamble favorable, fair, or unfavorable? (c) Suppose $U(w-1) = 10$, $U(w) = 11$, $U(w+1) = 15$, where $w$ is current wealth. If you behave according to expected utility theory, calculate the expected utility of accepting the gamble. (d) Will you accept the gamble? Explain why your decision may differ from the decision based only on expected monetary payoff. (e) Compare $U(w)$ with $\tfrac{1}{2} U(w-1) + \tfrac{1}{2} U(w+1)$. Over these three wealth levels, does the utility function display risk aversion, risk neutrality, or risk-loving behavior?</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p><strong>(a)</strong> $P(\text{spade}) = 1/4$ and $P(\text{non-spade}) = 3/4$. Spade and win: $\tfrac{1}{4} \cdot \tfrac{1}{2} = \tfrac{1}{8}$. Spade and lose: $\tfrac{1}{8}$. Non-spade and win: $\tfrac{3}{4} \cdot \tfrac{2}{6} = \tfrac{1}{4}$. Non-spade and lose: $\tfrac{3}{4} \cdot \tfrac{4}{6} = \tfrac{1}{2}$. So $P(\text{win}) = \tfrac{3}{8}$ and $P(\text{lose}) = \tfrac{5}{8}$. The simple gamble is $(\tfrac{3}{8} \circ \$1, \tfrac{5}{8} \circ -\$1)$.</p>
+<p><strong>(b)</strong> $E[G] = \tfrac{3}{8}(1) + \tfrac{5}{8}(-1) = -\tfrac{2}{8} = -\$0.25$. The gamble is <strong>unfavorable</strong>.</p>
+<p><strong>(c)</strong> Accepting gives wealth $w+1$ with probability $3/8$ and $w-1$ with probability $5/8$. So $EU(\text{accept}) = \tfrac{3}{8}(15) + \tfrac{5}{8}(10) = \tfrac{95}{8} = 11.875$.</p>
+<p><strong>(d)</strong> Rejecting gives $U(w) = 11$. Since $11.875 &gt; 11$, <strong>accept</strong>. Expected utility ranks gambles by expected utility, not by expected dollars. Here the expected dollar payoff is negative, but the utility of the wealth outcomes still favors the gamble.</p>
+<p><strong>(e)</strong> The equal-probability gamble around $w$ has $\tfrac{1}{2} U(w-1) + \tfrac{1}{2} U(w+1) = \tfrac{1}{2}(10) + \tfrac{1}{2}(15) = 12.5$. Since $12.5 &gt; 11 = U(w)$, the utility function displays <strong>risk-loving</strong> behavior over these three wealth levels.</p></div></div>
+<h2 id="9-quick-review">9. Quick review</h2>
+<ul><li>A <strong>gamble</strong> is a probability distribution over outcomes. Compound gambles reduce to simple gambles with the same final probabilities (axiom G6).</li><li><strong>Expected utility:</strong> $U(g) = \sum_i p_i u(a_i)$. Note $E[u(a)] \neq u(E[a])$ in general.</li><li>VNM utility is built from <strong>indifference probabilities</strong>, with $u(a_1) = 1$ and $u(a_n) = 0$.</li><li>Axioms G1 to G6 are the conditions behind the expected utility representation.</li><li><strong>Common mistake:</strong> applying $u$ to the expected payoff. Expected utility applies $u$ to each outcome first, then averages.</li></ul><nav class="pager" aria-label="Previous and next topic"><a class="prev" href="08-topics-consumer-2-revealed-preference.html"><span class="small">&larr; Previous</span><br>Topics in consumer theory 2: Revealed preference</a><a class="all" href="../index.html#topics">Back to topic list</a><a class="next" href="10-topics-consumer-4-uncertainty.html"><span class="small">Next &rarr;</span><br>Topics in consumer theory 4: Risk aversion, certainty equivalents and insurance</a></nav></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../index.html">Back to course home</a> &middot; <a href="../index.html#topics">Back to topic list</a></p>
+    <p class="small">Built from ECON 6013 (Fall 2026, Dr. Minhae Kim) course files. Study aid only; the lecture notes, exams and problem sets are the official sources.</p>
+  </div>
+</footer>
+</body>
+</html>

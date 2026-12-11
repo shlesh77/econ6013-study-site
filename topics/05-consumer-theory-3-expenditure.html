@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consumer theory 3: Expenditure minimization and duality | ECON 6013 Study Guide</title>
+<meta name="description" content="The expenditure function, Hicksian demand, Shephard&#x27;s lemma, the link between indirect utility and expenditure, and the duality between Marshallian and Hicksian demand.">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  chtml: { scale: 1, displayAlign: "left", displayIndent: "0" },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script defer src="../assets/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">ECON 6013 Study Guide</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#topics">All topics</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap topic"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="../index.html#topics">Topics</a> &rsaquo; <span>Consumer theory</span></nav><p class="kicker">Consumer theory &middot; Lecture 05 (slides and handout); Jehle and Reny Ch. 1.4</p><h1>Consumer theory 3: Expenditure minimization and duality</h1><p class="source-note"><strong>Source note:</strong> Lecture 05 slides and handout (Econ 6013 AU26). Midterm 1, Problem 1 (full) and Worksheet 2, Problem 2 (properties table) and Problem 1(d) are placed here. Problem Set 1, Problem 3 (Cobb-Douglas duality) is placed here. The slide practice problem has a generated solution.</p><nav class="on-page" aria-label="On this page"><p><strong>On this page</strong></p><ul><li><a href="#1-simple-explanation">1. Simple explanation</a></li><li><a href="#2-why-it-matters">2. Why it matters</a></li><li><a href="#3-theorem-or-key-result">3. Theorem or key result</a></li><li><a href="#4-assumptions">4. Assumptions</a></li><li><a href="#5-example">5. Example</a></li><li><a href="#6-worksheet-practice">6. Worksheet practice</a></li><li><a href="#7-quick-review">7. Quick review</a></li></ul></nav><h2 id="1-simple-explanation">1. Simple explanation</h2>
+<p>Utility maximization asks: <strong>given income, what is the highest utility?</strong> Expenditure minimization asks the reverse: <strong>given a target utility level, what is the smallest income that reaches it?</strong></p>
+<ul><li>The <strong>expenditure function</strong> $e(p, \bar{u})$ is the cheapest cost of reaching utility $\bar{u}$ at prices $p$:</li></ul>
+<div class="math-block" tabindex="0">$$e(p, \bar{u}) = \min_{x} \ p \cdot x \quad \text{subject to} \quad u(x) \ge \bar{u}.$$</div>
+<ul><li>The <strong>Hicksian (compensated) demand</strong> $x^h(p, \bar{u})$ is the bundle that solves this cost-minimization problem. It holds utility fixed.</li><li>The <strong>Marshallian demand</strong> $x(p, y)$ holds income fixed. The two demands answer different questions, and the difference between them is the income effect (see the next pages).</li></ul>
+<p>Think of an isoexpenditure line $p_1 x_1 + p_2 x_2 = e$. The cheapest line that still touches the indifference curve $\bar{u}$ gives $e(p, \bar{u})$, and the touching point is the Hicksian bundle.</p>
+<h2 id="2-why-it-matters">2. Why it matters</h2>
+<p>Duality lets us solve <strong>one</strong> problem and recover the other. Once we have $v(p, y)$, we can get $e(p, \bar{u})$, and once we have $e$, Shephard's lemma gives Hicksian demand directly. Estimation and welfare analysis (for example, measuring how much income compensates a price rise) use the expenditure function.</p>
+<h2 id="3-theorem-or-key-result">3. Theorem or key result</h2>
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Properties of the expenditure function (Theorem 1.7)</span></div><p>If $u$ is continuous and strictly increasing, $e(p, \bar{u})$ satisfies:</p>
+<ol><li>$e = 0$ at the lowest utility level in the range of $u$.</li><li>$e$ is continuous on its domain $\mathbb{R}^n_{++} \times U$.</li><li>For all $p \gg 0$, $e$ is strictly increasing and unbounded above in $\bar{u}$.</li><li>$e$ is increasing in $p$.</li><li>$e$ is homogeneous of degree 1 in $p$.</li><li>$e$ is concave in $p$.</li></ol>
+<p>If $u$ is strictly concave in addition, Shephard's lemma holds:</p>
+<ol><li>$\displaystyle \frac{\partial e(p, \bar{u})}{\partial p_i} = x^h_i(p, \bar{u})$, for $p \gg 0$ and $i = 1, \dots, n$.</li></ol></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Relation between $v$ and $e$ (Theorem 1.8)</span></div><p>For continuous, strictly increasing $u$, and for all $p \gg 0$, $y \ge 0$, $\bar{u}$ in the range of $u$:</p>
+<div class="math-block" tabindex="0">$$e(p, v(p, y)) = y \qquad \text{and} \qquad v(p, e(p, \bar{u})) = \bar{u}.$$</div>
+<p>So we do not need to solve two separate constrained problems.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Duality between Marshallian and Hicksian demand (Theorem 1.9)</span></div><p>For $p \gg 0$, $y \ge 0$, $\bar{u}$ in the range of $u$:</p>
+<div class="math-block" tabindex="0">$$x_i(p, y) = x^h_i\big(p, v(p, y)\big) \qquad \text{and} \qquad x^h_i(p, \bar{u}) = x_i\big(p, e(p, \bar{u})\big).$$</div>
+<p>If $x^*$ solves utility maximization at $(p, y)$, it solves expenditure minimization at $(p, \bar{u})$ with $\bar{u} = u(x^*)$, and conversely.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Roy's identity and Shephard's lemma (recovering demand)</span></div><ul><li><strong>Roy's identity</strong> (from $v$): $x_i(p, y) = -\dfrac{\partial v / \partial p_i}{\partial v / \partial y}$.</li><li><strong>Shephard's lemma</strong> (from $e$): $x^h_i(p, \bar{u}) = \dfrac{\partial e(p, \bar{u})}{\partial p_i}$.</li></ul></div>
+<h2 id="4-assumptions">4. Assumptions</h2>
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Strictly increasing utility</span></div><p>Ensures that the cost-minimizing bundle meets the utility target exactly, so the constraint $u(x) \ge \bar{u}$ binds. It also makes $e$ strictly increasing in $\bar{u}$, so the two functions can be inverted.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Strict positivity of prices</span></div><p>Keeps the expenditure function continuous and differentiable in the interior of the price space. Shephard's lemma is stated for $p \gg 0$.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Strict concavity (for Shephard's lemma)</span></div><p>Strict concavity makes the Hicksian demand a single bundle, so the expenditure function is differentiable. Without it, the derivative may not exist.</p></div>
+<h2 id="5-example">5. Example</h2>
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 1: CES expenditure function and Hicksian demand (lecture)</span></div><p>For the CES form $u = (x_1^{\rho} + x_2^{\rho})^{1/\rho}$, the Hicksian demands satisfy</p>
+<div class="math-block" tabindex="0">$$x^h_i(p, \bar{u}) = \bar{u} \left(p_1^{r} + p_2^{r}\right)^{(1/r) - 1} p_i^{\,r - 1}, \quad i = 1, 2,$$</div>
+<p>and the matching Marshallian demands are $x_i(p, y) = \dfrac{y\, p_i^{\,r-1}}{p_1^{r} + p_2^{r}}$. Check: Shephard's lemma applied to $e(p, \bar{u}) = \bar{u}\,(p_1^r + p_2^r)^{1/r}$ gives $\partial e / \partial p_i = \bar{u}(p_1^r + p_2^r)^{1/r - 1} p_i^{r-1}$, the same as $x^h_i$.</p></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 2: Why expenditure is concave in prices (lecture argument)</span></div><p>If a price vector is an average of two others, $p'' = t p + (1-t) p'$, the consumer can buy the same bundle that was optimal at $p$ or $p'$. The cost of that bundle at $p''$ is the average of its cost at $p$ and at $p'$. Minimum expenditure cannot be larger than this average, so $e(p'', \bar{u}) \le t e(p, \bar{u}) + (1-t) e(p', \bar{u})$.</p></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 3: Slide practice problem, expenditure minimization with $u = x_1^{1/2} x_2^{1/2}$ (lecture 05)</span></div><div class="block-question"><p class="part-label">Question</p><p>A consumer has utility $u(x_1, x_2) = x_1^{1/2} x_2^{1/2}$. Given prices $p \gg 0$ and target utility $\bar{u} &gt; 0$:</p>
+<ol><li>Set up the expenditure-minimization problem.</li><li>Find the Hicksian demands $x^h_1(p, \bar{u})$ and $x^h_2(p, \bar{u})$.</li><li>Derive the expenditure function $e(p, \bar{u})$.</li><li>Verify Shephard's lemma for Good 1.</li></ol></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><ol><li>$\min_{x_1, x_2 \ge 0} p_1 x_1 + p_2 x_2$ subject to $x_1^{1/2} x_2^{1/2} \ge \bar{u}$.</li><li>The tangency condition is $\dfrac{x_2}{x_1} = \dfrac{p_1}{p_2}$, so $x_2 = \dfrac{p_1}{p_2} x_1$. Substituting into the constraint: $x_1 \sqrt{p_1/p_2} = \bar{u}$, which gives $x^h_1 = \bar{u}\sqrt{p_2/p_1}$. Then $x^h_2 = \dfrac{p_1}{p_2} x^h_1 = \bar{u}\sqrt{p_1/p_2}$.</li><li>$e = p_1 x^h_1 + p_2 x^h_2 = \bar{u}\sqrt{p_1 p_2} + \bar{u}\sqrt{p_1 p_2} = 2\bar{u}\sqrt{p_1 p_2}$.</li><li>$\dfrac{\partial e}{\partial p_1} = 2\bar{u} \cdot \dfrac{1}{2}\sqrt{p_2/p_1} = \bar{u}\sqrt{p_2/p_1} = x^h_1$. Shephard's lemma holds.</li></ol></div></div>
+<h2 id="6-worksheet-practice">6. Worksheet practice</h2>
+<div class="block block-ws"><div class="block-head"><span class="tag tag-ws">Worksheet</span> <span class="block-title">Worksheet 2, Problem 1(d): Shephard's lemma for Cobb-Douglas</span></div><div class="block-question"><p class="part-label">Question</p><p>Suppose the expenditure function is $e(p, \bar{u}) = \dfrac{\bar{u}\, p_1^{\alpha} p_2^{1-\alpha}}{\alpha^{\alpha}(1-\alpha)^{1-\alpha}}$. Use Shephard's lemma to recover $x^h_1(p, \bar{u})$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p>By Shephard's lemma, $x^h_1(p, \bar{u}) = \dfrac{\partial e}{\partial p_1}$. Differentiating,</p>
+<div class="math-block" tabindex="0">$$x^h_1(p, \bar{u}) = \frac{\alpha \bar{u}\, p_1^{\alpha-1} p_2^{1-\alpha}}{\alpha^{\alpha}(1-\alpha)^{1-\alpha}} = \bar{u} \left(\frac{\alpha\, p_2}{(1-\alpha)\, p_1}\right)^{1-\alpha}.$$</div></div></div>
+
+<div class="block block-ws"><div class="block-head"><span class="tag tag-ws">Worksheet</span> <span class="block-title">Worksheet 2, Problem 2: Properties of $v$ and $e$</span></div><div class="block-question"><p class="part-label">Question</p><p>Assume $u(x)$ is continuous and strictly increasing on $\mathbb{R}^n_+$. Choose the properties that correspond to the indirect utility function and to the expenditure function. Some properties may be used more than once, and some may not be used.</p>
+<ol><li>Homogeneous of degree zero in $(p, y)$</li><li>Homogeneous of degree one in $p$</li><li>Continuous on its domain</li><li>Concave in $p$</li><li>Increasing in $p$</li><li>Quasiconvex in $(p, y)$</li><li>Nonincreasing in $p$</li><li>Strictly increasing in $y$</li><li>For every $p \gg 0$, strictly increasing and unbounded above in $u$</li></ol></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><div class="table-wrap" tabindex="0"><table><thead><tr><th>Function</th><th>Properties</th></tr></thead><tbody><tr><td>Indirect utility function $v(p, y)$</td><td>1, 3, 6, 7, 8</td></tr><tr><td>Expenditure function $e(p, u)$</td><td>2, 3, 4, 5, 9</td></tr></tbody></table></div></div></div>
+
+<div class="block block-mid"><div class="block-head"><span class="tag tag-mid">Midterm</span> <span class="block-title">Midterm 1, Problem 1: Cobb-Douglas utility, Hicksian demand and expenditure (60 points)</span></div><div class="block-question"><p class="part-label">Question</p><p>Consider the Cobb-Douglas utility function $u(x_1, x_2) = x_1^{\alpha} x_2^{1-\alpha}$, $0 &lt; \alpha &lt; 1$, with $p \gg 0$ and target utility level $\bar{u} &gt; 0$.</p>
+<p>(a) (10 points) Does this utility function represent convex preferences? Briefly justify your answer. (b) (20 points) Derive the Hicksian demands $h_1(p, \bar{u})$ and $h_2(p, \bar{u})$. (c) (20 points) Using your Hicksian demands from part (b), derive the expenditure function $e(p, \bar{u})$. (d) (10 points) Using your expenditure function from part (c), apply Shephard's lemma to recover the Hicksian demand for Good 1. Verify that it agrees with your answer in part (b).</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p><strong>(a)</strong> Yes. For $0 &lt; \alpha &lt; 1$ the Cobb-Douglas utility is quasiconcave (strictly quasiconcave on $\mathbb{R}^2_{++}$). Its upper contour sets are convex, so the preferences are convex. Equivalently, if $u(x) \ge \bar{u}$ and $u(z) \ge \bar{u}$, then $u(tx + (1-t)z) \ge \bar{u}$ for all $t \in [0,1]$.</p>
+<p><strong>(b)</strong> The expenditure-minimization problem is $\min_{x_1, x_2 \ge 0} p_1 x_1 + p_2 x_2$ subject to $x_1^{\alpha} x_2^{1-\alpha} \ge \bar{u}$. Utility is strictly increasing, so the constraint binds. The Lagrangian is $\mathcal{L} = p_1 x_1 + p_2 x_2 + \lambda[\bar{u} - x_1^{\alpha} x_2^{1-\alpha}]$. The first-order conditions are</p>
+<div class="math-block" tabindex="0">$$p_1 = \lambda \alpha x_1^{\alpha - 1} x_2^{1-\alpha}, \qquad p_2 = \lambda (1-\alpha) x_1^{\alpha} x_2^{-\alpha}.$$</div>
+<p>Dividing gives $\dfrac{p_1}{p_2} = \dfrac{\alpha}{1-\alpha}\dfrac{x_2}{x_1}$, so $x_2 = \dfrac{1-\alpha}{\alpha}\dfrac{p_1}{p_2} x_1$. Substituting into $x_1^{\alpha} x_2^{1-\alpha} = \bar{u}$:</p>
+<div class="math-block" tabindex="0">$$x_1 = \bar{u}\left(\frac{\alpha}{1-\alpha}\frac{p_2}{p_1}\right)^{1-\alpha}, \qquad \text{so} \qquad h_1(p, \bar{u}) = \bar{u}\left(\frac{\alpha}{1-\alpha}\right)^{1-\alpha}\left(\frac{p_2}{p_1}\right)^{1-\alpha}.$$</div>
+<p>Similarly,</p>
+<div class="math-block" tabindex="0">$$h_2(p, \bar{u}) = \bar{u}\left(\frac{1-\alpha}{\alpha}\right)^{\alpha}\left(\frac{p_1}{p_2}\right)^{\alpha}.$$</div>
+<p><strong>(c)</strong> The expenditure function is $e(p, \bar{u}) = p_1 h_1 + p_2 h_2$. Using the results above,</p>
+<div class="math-block" tabindex="0">$$p_1 h_1 = \bar{u}\left(\frac{\alpha}{1-\alpha}\right)^{1-\alpha} p_1^{\alpha} p_2^{1-\alpha}, \qquad p_2 h_2 = \bar{u}\left(\frac{1-\alpha}{\alpha}\right)^{\alpha} p_1^{\alpha} p_2^{1-\alpha}.$$</div>
+<p>Adding and simplifying,</p>
+<div class="math-block" tabindex="0">$$e(p, \bar{u}) = \bar{u}\, p_1^{\alpha} p_2^{1-\alpha}\left[\left(\frac{\alpha}{1-\alpha}\right)^{1-\alpha} + \left(\frac{1-\alpha}{\alpha}\right)^{\alpha}\right] = \frac{\bar{u}\, p_1^{\alpha} p_2^{1-\alpha}}{\alpha^{\alpha}(1-\alpha)^{1-\alpha}}.$$</div>
+<p><strong>(d)</strong> By Shephard's lemma, $h_1(p, \bar{u}) = \dfrac{\partial e}{\partial p_1}$. With $e = \dfrac{\bar{u}\, p_1^{\alpha} p_2^{1-\alpha}}{\alpha^{\alpha}(1-\alpha)^{1-\alpha}}$,</p>
+<div class="math-block" tabindex="0">$$\frac{\partial e}{\partial p_1} = \frac{\alpha \bar{u}\, p_1^{\alpha-1} p_2^{1-\alpha}}{\alpha^{\alpha}(1-\alpha)^{1-\alpha}} = \bar{u}\left(\frac{\alpha}{1-\alpha}\right)^{1-\alpha}\left(\frac{p_2}{p_1}\right)^{1-\alpha} = h_1(p, \bar{u}).$$</div>
+<p>This agrees with part (b).</p></div></div>
+
+<div class="block block-ps"><div class="block-head"><span class="tag tag-ps">Assignment / Problem Set</span> <span class="block-title">Problem Set 1, Problem 3: Cobb-Douglas demand, duality and Roy's identity</span></div><div class="block-question"><p class="part-label">Question</p><p>Consider $u(x_1, x_2) = x_1^{1/3} x_2^{2/3}$, where $x_1 &gt; 0$ and $x_2 &gt; 0$, with budget constraint $p_1 x_1 + p_2 x_2 \le y$, $p_1, p_2, y &gt; 0$.</p>
+<p>(a) Derive the Marshallian demand functions. (b) Derive the indirect utility function. (c) Use Roy's identity to recover the Marshallian demand for Good 1. Verify that it coincides with your demand from (a). (d) Derive the expenditure function. (e) Use Shephard's lemma to recover the Hicksian demand for Good 1. (f) Verify the duality identity $e(p, v(p, y)) = y$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p><strong>(a)</strong> The budget binds. The first-order conditions are $\tfrac{1}{3} x_1^{-2/3} x_2^{2/3} = \lambda p_1$ and $\tfrac{2}{3} x_1^{1/3} x_2^{-1/3} = \lambda p_2$. Their ratio gives $p_2 x_2 = 2 p_1 x_1$. With the budget, $p_1 x_1 + 2p_1 x_1 = y$, so</p>
+<div class="math-block" tabindex="0">$$x_1(p, y) = \frac{y}{3 p_1}, \qquad x_2(p, y) = \frac{2y}{3 p_2}.$$</div>
+<p><strong>(b)</strong> Substituting into $u$:</p>
+<div class="math-block" tabindex="0">$$v(p, y) = \left(\frac{y}{3p_1}\right)^{1/3}\left(\frac{2y}{3p_2}\right)^{2/3} = \frac{2^{2/3}}{3}\, \frac{y}{p_1^{1/3} p_2^{2/3}}.$$</div>
+<p><strong>(c)</strong> $v = \dfrac{2^{2/3}}{3}\, y\, p_1^{-1/3} p_2^{-2/3}$. So $\dfrac{\partial v}{\partial p_1} = -\dfrac{2^{2/3}}{9}\, y\, p_1^{-4/3} p_2^{-2/3}$ and $\dfrac{\partial v}{\partial y} = \dfrac{2^{2/3}}{3}\, p_1^{-1/3} p_2^{-2/3}$. Roy's identity gives</p>
+<div class="math-block" tabindex="0">$$x_1 = -\frac{-\tfrac{2^{2/3}}{9} y\, p_1^{-4/3} p_2^{-2/3}}{\tfrac{2^{2/3}}{3} p_1^{-1/3} p_2^{-2/3}} = \frac{y}{3 p_1},$$</div>
+<p>which matches part (a).</p>
+<p><strong>(d)</strong> Minimize $p_1 x_1 + p_2 x_2$ subject to $x_1^{1/3} x_2^{2/3} \ge u$. The tangency condition is $x_2 = \dfrac{2 p_1}{p_2} x_1$. Substituting into the constraint gives $x_1 \left(\dfrac{2p_1}{p_2}\right)^{2/3} = u$, so</p>
+<div class="math-block" tabindex="0">$$h_1(p, u) = u\left(\frac{p_2}{2p_1}\right)^{2/3}, \qquad h_2(p, u) = \frac{2p_1}{p_2} h_1 = u\left(\frac{2p_1}{p_2}\right)^{1/3}.$$</div>
+<p>Then $e(p, u) = p_1 h_1 + p_2 h_2 = u\left[p_1^{1/3} p_2^{2/3} 2^{-2/3} + p_1^{1/3} p_2^{2/3} 2^{1/3}\right] = \dfrac{3}{2^{2/3}}\, u\, p_1^{1/3} p_2^{2/3}$, because $2^{-2/3} + 2^{1/3} = 2^{-2/3}(1 + 2) = 3 \cdot 2^{-2/3}$.</p>
+<p><strong>(e)</strong> By Shephard's lemma, $x^h_1 = \dfrac{\partial e}{\partial p_1} = \dfrac{3}{2^{2/3}} \cdot \dfrac{1}{3}\, u\, p_1^{-2/3} p_2^{2/3} = u\, 2^{-2/3} p_1^{-2/3} p_2^{2/3}$. This equals $h_1 = u\left(\dfrac{p_2}{2p_1}\right)^{2/3}$ from part (d).</p>
+<p><strong>(f)</strong> From part (b), $v(p, y) = \dfrac{2^{2/3}}{3}\, y\, p_1^{-1/3} p_2^{-2/3}$. Substituting into $e$:</p>
+<div class="math-block" tabindex="0">$$e(p, v(p, y)) = \frac{3}{2^{2/3}} \cdot \frac{2^{2/3}}{3}\, y\, p_1^{-1/3} p_2^{-2/3} \, p_1^{1/3} p_2^{2/3} = y.$$</div></div></div>
+<h2 id="7-quick-review">7. Quick review</h2>
+<ul><li>$e(p, \bar{u}) = \min p \cdot x$ s.t. $u(x) \ge \bar{u}$. It is homogeneous of degree 1 in $p$, concave in $p$, and increasing in $p$ and $\bar{u}$.</li><li><strong>Shephard's lemma:</strong> $x^h_i = \partial e / \partial p_i$.</li><li><strong>Roy's identity:</strong> $x_i = -(\partial v / \partial p_i)/(\partial v / \partial y)$.</li><li><strong>Duality:</strong> $e(p, v(p,y)) = y$ and $v(p, e(p, \bar{u})) = \bar{u}$. Also $x_i(p, y) = x^h_i(p, v(p,y))$.</li><li><strong>Common mistake:</strong> confusing the Marshallian bundle (income fixed) with the Hicksian bundle (utility fixed).</li></ul><nav class="pager" aria-label="Previous and next topic"><a class="prev" href="04-consumer-theory-2-utility-maximization.html"><span class="small">&larr; Previous</span><br>Consumer theory 2: Utility maximization and Marshallian demand</a><a class="all" href="../index.html#topics">Back to topic list</a><a class="next" href="06-consumer-theory-4-slutsky.html"><span class="small">Next &rarr;</span><br>Consumer theory 4: Slutsky equation, the law of demand and elasticities</a></nav></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../index.html">Back to course home</a> &middot; <a href="../index.html#topics">Back to topic list</a></p>
+    <p class="small">Built from ECON 6013 (Fall 2026, Dr. Minhae Kim) course files. Study aid only; the lecture notes, exams and problem sets are the official sources.</p>
+  </div>
+</footer>
+</body>
+</html>

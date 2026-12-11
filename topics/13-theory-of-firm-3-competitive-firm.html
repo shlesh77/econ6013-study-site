@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theory of the firm 3: The competitive firm, profit function and shutdown | ECON 6013 Study Guide</title>
+<meta name="description" content="Profit maximization for a competitive firm, the profit function and Hotelling&#x27;s lemma, short-run profit and the shutdown condition. Problem Set 3 (all four problems, with the provided solutions) is placed here.">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  chtml: { scale: 1, displayAlign: "left", displayIndent: "0" },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script defer src="../assets/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">ECON 6013 Study Guide</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#topics">All topics</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap topic"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="../index.html#topics">Topics</a> &rsaquo; <span>Theory of the firm</span></nav><p class="kicker">Theory of the firm &middot; Lecture 13 (slides); Jehle and Reny Ch. 3.5 and 3.6</p><h1>Theory of the firm 3: The competitive firm, profit function and shutdown</h1><p class="source-note"><strong>Source note:</strong> Lecture 13 slides "Theory of the Firm 3" (Econ 6013 AU26, October 13, 2026). Problem Set 3 (due October 15, 2026; complete exactly three of four problems; Problems 1 to 4 with the provided solution file). Concept checks have generated solutions.</p><nav class="on-page" aria-label="On this page"><p><strong>On this page</strong></p><ul><li><a href="#1-simple-explanation">1. Simple explanation</a></li><li><a href="#2-why-it-matters">2. Why it matters</a></li><li><a href="#3-theorem-or-key-result">3. Theorem or key result</a></li><li><a href="#4-assumptions">4. Assumptions</a></li><li><a href="#5-example">5. Example</a></li><li><a href="#6-worksheet-practice">6. Worksheet practice</a></li><li><a href="#7-midterm-practice">7. Midterm practice</a></li><li><a href="#8-assignment-problem-set-practice">8. Assignment / problem-set practice</a></li><li><a href="#9-quick-review">9. Quick review</a></li></ul></nav><h2 id="1-simple-explanation">1. Simple explanation</h2>
+<p>A <strong>competitive firm</strong> takes its output price $p$ and its input prices $w$ as given. It chooses how much to produce and which inputs to use, in order to maximize profit $\pi = p y - w \cdot x$ subject to $f(x) \ge y$. At an interior optimum, each input is paid its <strong>marginal revenue product</strong>, $p f_i(x^*) = w_i$. Output is chosen where price equals marginal cost. A firm that loses money may still produce, but only if price covers its average variable cost.</p>
+<h2 id="2-why-it-matters">2. Why it matters</h2>
+<p>Profit maximization gives the firm's <strong>supply</strong> (how much it produces at each price) and its <strong>input demand</strong> (how much of each input it wants at each price). These are the building blocks of partial equilibrium and of general equilibrium. The shutdown rule explains why firms stop producing when prices fall too far.</p>
+<h2 id="3-theorem-or-key-result">3. Theorem or key result</h2>
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Profit maximization (direct form)</span></div><div class="math-block" tabindex="0">$$\max_{x \ge 0, \, y \ge 0} \; py - w \cdot x \quad \text{s.t.} \quad f(x) \ge y.$$</div>
+<p>For $p &gt; 0$, $y = f(x)$ at an optimum, so the problem is $\max_{x \ge 0} \; p f(x) - w \cdot x$. The marginal product and marginal revenue product of input $i$ are $MP_i = f_i(x)$ and $MRP_i = p f_i(x)$. At an interior optimum, $MRP_i(x^*) = w_i$ for every $i$. Dividing two first-order conditions gives $MRTS_{ij}(x^*) = w_i / w_j$.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Two-step approach</span></div><ol><li>For each output $y$, find the minimum cost $c(w, y)$.</li><li>Choose output to maximize $\max_{y \ge 0} \{ p y - c(w, y) \}$.</li></ol>
+<p>At an interior optimum, $p = c_y(w, y^*)$, and the second-order condition is $c_{yy}(w, y^*) \ge 0$. The boundary $y = 0$ must also be compared.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">The profit function</span></div><p>Output supply is $y^* = y(p, w)$ and profit-maximizing input demand is $x^* = x(p, w)$. The profit function is</p>
+<div class="math-block" tabindex="0">$$\pi(p, w) = \max_{x \ge 0, y \ge 0} \{ p y - w \cdot x : f(x) \ge y \} = \max_{y \ge 0} \{ p y - c(w, y) \}.$$</div>
+<p>Unlike conditional input demand $x(w, y)$, profit-maximizing input demand depends on the output price, because the firm also chooses its output.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Properties of the profit function (where well-defined and under the relevant regularity conditions)</span></div><ul><li>Continuous in prices.</li><li>Nondecreasing in $p$; nonincreasing in $w$.</li><li>Homogeneous of degree one in all prices: $\pi(tp, tw) = t \, \pi(p, w)$.</li><li>Convex in $(p, w)$. Contrast: the cost function is concave in input prices.</li></ul></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Hotelling's lemma (where differentiable and $f$ is strictly concave)</span></div><div class="math-block" tabindex="0">$$\frac{\partial \pi(p, w)}{\partial p} = y(p, w), \qquad -\frac{\partial \pi(p, w)}{\partial w_i} = x_i(p, w).$$</div>
+<p>Differentiating with respect to the output price gives optimal output. Differentiating with respect to an input price gives the negative of optimal input demand.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Properties of output supply and input demand</span></div><p>If the profit function is sufficiently differentiable, then $y(tp, tw) = y(p, w)$ and $x_i(tp, tw) = x_i(p, w)$ for $t &gt; 0$. Own-price effects satisfy $\partial y / \partial p \ge 0$ and $\partial x_i / \partial w_i \le 0$. The substitution matrix of net-supply responses is symmetric and positive semidefinite.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Short-run (restricted) profit</span></div><p>Partition inputs into variable inputs $x$ (price $w$) and fixed inputs $\bar{x}$ (price $\bar{w}$):</p>
+<div class="math-block" tabindex="0">$$\pi^{SR}(p, w, \bar{w}; \bar{x}) = \max_{x \ge 0, \, y \ge 0} \{ p y - w \cdot x - \bar{w} \cdot \bar{x} : f(x, \bar{x}) \ge y \}.$$</div>
+<p>Fixed inputs are not choice variables. Their expenditure is still part of total profit. Where differentiable, $\partial \pi^{SR} / \partial p = y^{SR}$ and $-\partial \pi^{SR} / \partial w_i = x_i^{SR}$.</p></div>
+
+<div class="block block-theorem"><div class="block-head"><span class="tag tag-theorem">Theorem / Key Result</span> <span class="block-title">Shutdown condition</span></div><p>For short-run total cost $STC(y) = TVC(y) + TFC$, the firm compares producing $y &gt; 0$ with shutting down. Producing gives $\pi(y) = py - TVC(y) - TFC$, and shutting down gives $\pi(0) = -TFC$. So producing is preferred when $p y - TVC(y) \ge 0$, that is, when $p \ge AVC(y)$. The shutdown price is</p>
+<div class="math-block" tabindex="0">$$p_{SD} = \min_{y &gt; 0} AVC(y).$$</div>
+<p>If $p &lt; p_{SD}$, the optimal output is $y = 0$. If $p &gt; p_{SD}$, the firm can profitably operate relative to shutting down. An interior operating optimum satisfies $p = MC(y^*)$.</p></div>
+<h2 id="4-assumptions">4. Assumptions</h2>
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Competitive markets</span></div><p>The firm takes both the output price $p$ and the input prices $w$ as given.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Differentiability and concavity</span></div><p>Hotelling's lemma needs the profit function to be differentiable, which holds when $f$ is strictly concave (as the slides state). Without this, the derivative formulas may not apply.</p></div>
+
+<div class="block block-assumption"><div class="block-head"><span class="tag tag-assumption">Assumption</span> <span class="block-title">Finite maximum</span></div><p>A finite maximum is not guaranteed. Under global increasing returns to scale, a bundle with positive profit can be scaled up to earn more, so profit has no finite maximum.</p></div>
+<h2 id="5-example">5. Example</h2>
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 1: Profit maximization with a quadratic cost (concept check from the slides, generated solution)</span></div><div class="block-question"><p class="part-label">Question</p><p>Suppose $c(y) = y^2 + 4y$ and $p = 12$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><ol><li>$\pi(y) = 12 y - (y^2 + 4y) = 8y - y^2$.</li><li>The first-order condition is $8 - 2y = 0$, so $y^* = 4$. The second-order condition holds since $\pi'' = -2 &lt; 0$.</li><li>Maximum profit is $\pi(4) = 32 - 16 = 16$.</li></ol></div></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 2: Hotelling's lemma (concept check from the slides, generated solution)</span></div><div class="block-question"><p class="part-label">Question</p><p>Let $\pi(p, w) = \dfrac{p^2}{4w}$, with $p, w &gt; 0$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><ol><li>$y(p, w) = \dfrac{\partial \pi}{\partial p} = \dfrac{p}{2w}$.</li><li>$x(p, w) = -\dfrac{\partial \pi}{\partial w} = \dfrac{p^2}{4w^2}$.</li><li>An increase in $p$ raises output supply, since $\partial y / \partial p = 1/(2w) &gt; 0$.</li></ol></div></div>
+
+<div class="block block-example"><div class="block-head"><span class="tag tag-example">Example</span> <span class="block-title">Example 3: Shutdown decision (concept check from the slides, generated solution)</span></div><div class="block-question"><p class="part-label">Question</p><p>A firm has $TVC(y) = y^2 + 4y$, $TFC = 20$, and $p = 10$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Worked solution (generated, please check)</span></p><ol><li>$MC(y) = 2y + 4 = 10$ gives $y = 3$.</li><li>Profit at $y = 3$ is $30 - (9 + 12) - 20 = -11$. Profit from shutting down is $-TFC = -20$.</li><li>The firm should produce, since $-11 &gt; -20$. A negative profit does not by itself imply shutdown. The firm still covers its variable cost, $AVC(3) = 7 &lt; 10$, so it contributes to paying its fixed cost.</li></ol></div></div>
+<h2 id="6-worksheet-practice">6. Worksheet practice</h2>
+<p>No worksheet item is placed on this page. Worksheet 6 and Worksheet 7 are on the <a href="11-theory-of-firm-1-production.html">Theory of the firm 1</a> page.</p>
+<h2 id="7-midterm-practice">7. Midterm practice</h2>
+<p>No midterm item in the provided files is labeled as Lecture 13 material.</p>
+<h2 id="8-assignment-problem-set-practice">8. Assignment / problem-set practice</h2>
+<p>Complete exactly three of the four problems. Each problem is worth 20 points.</p>
+<div class="block block-ps"><div class="block-head"><span class="tag tag-ps">Assignment / Problem Set</span> <span class="block-title">Problem Set 3, Problem 1 (due October 15, 2026)</span></div><div class="block-question"><p class="part-label">Question</p><p><strong>Problem 1.</strong> Consider the production function $f(x_1, x_2, x_3) = \left(2 x_1^{1/3} + 3 x_2^{1/3}\right)^3 x_3^{1/2}$, with $x_1, x_2, x_3 &gt; 0$. (a) Compute $f_1$ and $f_2$, and derive $MRTS_{12}$. (b) Does $MRTS_{12}$ depend on $x_3$? What does this imply about weak separability of $\{x_1, x_2\}$ from $x_3$? (c) Let $r = x_2 / x_1$. Express $MRTS_{12}$ as a function of $r$ and derive $\sigma_{12}$. (d) Determine whether $f$ is homogeneous. If so, find its degree and classify global returns to scale. (e) Compute the elasticity of scale $\mu(x) = \sum_{i=1}^3 f_i(x) x_i / f(x)$. Compare with part (d).</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p>(a) Let $A = 2x_1^{1/3} + 3x_2^{1/3}$, so $f = A^3 x_3^{1/2}$. Then $f_1 = 2A^2 x_1^{-2/3} x_3^{1/2}$ and $f_2 = 3A^2 x_2^{-2/3} x_3^{1/2}$. So $MRTS_{12} = \dfrac{2}{3}\left(\dfrac{x_2}{x_1}\right)^{2/3}$.</p>
+<p>(b) $MRTS_{12}$ does not depend on $x_3$, so $\partial MRTS_{12} / \partial x_3 = 0$. Therefore $\{x_1, x_2\}$ is weakly separable from $x_3$.</p>
+<p>(c) With $r = x_2/x_1$, $MRTS_{12} = \tfrac{2}{3} r^{2/3}$. So $\dfrac{d \ln MRTS_{12}}{d \ln r} = \dfrac{2}{3}$ and $\sigma_{12} = \dfrac{d \ln r}{d \ln MRTS_{12}} = \dfrac{3}{2}$.</p>
+<p>(d) For $t &gt; 0$, $f(tx) = \left[t^{1/3}(2x_1^{1/3} + 3x_2^{1/3})\right]^3 (t x_3)^{1/2} = t^{3/2} f(x)$. So $f$ is homogeneous of degree $\tfrac{3}{2}$. Since $\tfrac{3}{2} &gt; 1$, the technology has <strong>increasing returns to scale</strong>.</p>
+<p>(e) The output elasticity of input 1 is $\mu_1 = \dfrac{2 x_1^{1/3}}{2 x_1^{1/3} + 3 x_2^{1/3}}$, and of input 2 is $\mu_2 = \dfrac{3 x_2^{1/3}}{2 x_1^{1/3} + 3 x_2^{1/3}}$, so $\mu_1 + \mu_2 = 1$. For input 3, $\mu_3 = \tfrac{1}{2}$. So $\mu(x) = \tfrac{3}{2} &gt; 1$, which is locally increasing returns and agrees with part (d).</p></div></div>
+
+<div class="block block-ps"><div class="block-head"><span class="tag tag-ps">Assignment / Problem Set</span> <span class="block-title">Problem Set 3, Problem 2 (due October 15, 2026)</span></div><div class="block-question"><p class="part-label">Question</p><p><strong>Problem 2.</strong> A firm has production function $f(x_1, x_2) = x_1^{1/3} x_2^{1/2}$ and faces strictly positive input prices $w_1$ and $w_2$. (a) For $y &gt; 0$, write the cost-minimization problem. (b) Assuming an interior solution, derive $x_1(w, y)$ and $x_2(w, y)$. (c) Derive the cost function $c(w, y)$. (d) Use Shephard's lemma to recover one conditional input demand from $c$. (e) Is $f$ homothetic? Use your cost function to verify the relationship between output and cost implied by homogeneity.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p>(a) $\min_{x_1, x_2 \ge 0} w_1 x_1 + w_2 x_2$ s.t. $x_1^{1/3} x_2^{1/2} = y$ (the constraint binds since $f$ is strictly increasing).</p>
+<p>(b) The first-order conditions give $w_1 / w_2 = \tfrac{2}{3} \, x_2 / x_1$, so $x_2 = \tfrac{3}{2} \dfrac{w_1}{w_2} x_1$. Substituting into the constraint, $x_1^{5/6} \left(\tfrac{3 w_1}{2 w_2}\right)^{1/2} = y$. Hence</p>
+<div class="math-block" tabindex="0">$$x_1(w, y) = y^{6/5} \left(\frac{2 w_2}{3 w_1}\right)^{3/5}, \qquad x_2(w, y) = y^{6/5} \left(\frac{3 w_1}{2 w_2}\right)^{2/5}.$$</div>
+<p>(c) From $w_2 x_2 = \tfrac{3}{2} w_1 x_1$, cost is $c = w_1 x_1 + w_2 x_2 = \tfrac{5}{2} w_1 x_1$. So</p>
+<div class="math-block" tabindex="0">$$c(w, y) = \tfrac{5}{2} \left(\tfrac{2}{3}\right)^{3/5} y^{6/5} w_1^{2/5} w_2^{3/5}.$$</div>
+<p>(d) $\dfrac{\partial c}{\partial w_1} = \tfrac{5}{2} \cdot \tfrac{2}{5} \left(\tfrac{2}{3}\right)^{3/5} y^{6/5} w_1^{-3/5} w_2^{3/5} = y^{6/5} \left(\dfrac{2 w_2}{3 w_1}\right)^{3/5} = x_1(w, y)$.</p>
+<p>(e) $f$ is homogeneous of degree $\tfrac{1}{3} + \tfrac{1}{2} = \tfrac{5}{6}$, so it is homothetic. Then $c(w, y) = y^{6/5} c(w, 1)$, which matches the formula in (c).</p></div></div>
+
+<div class="block block-ps"><div class="block-head"><span class="tag tag-ps">Assignment / Problem Set</span> <span class="block-title">Problem Set 3, Problem 3 (due October 15, 2026)</span></div><div class="block-question"><p class="part-label">Question</p><p><strong>Problem 3.</strong> Suppose $x_1(w_1, w_2, y) = \dfrac{3y}{4} \sqrt{\dfrac{w_2}{w_1}}$ and $x_2(w_1, w_2, y) = \dfrac{3y}{4} \sqrt{\dfrac{w_1}{w_2}}$ are proposed as conditional input demands. (a) Show that each is homogeneous of degree zero in input prices. (b) Compute the substitution matrix $D_w x(w, y)$. (c) Is it symmetric? Why does symmetry matter for the existence of a cost function? (d) Show that it is negative semidefinite. (e) Compute $w \cdot x(w, y)$. Is it strictly increasing in $y$? (f) Can these functions be generated by cost-minimizing behavior? Explain using the Integrability Theorem.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p>(a) Replacing $(w_1, w_2)$ by $(tw_1, tw_2)$ leaves the ratio $w_2/w_1$ unchanged, so both demands are unchanged.</p>
+<p>(b) $\dfrac{\partial x_1}{\partial w_1} = -\dfrac{3y}{8} \dfrac{\sqrt{w_2}}{w_1^{3/2}}$, $\dfrac{\partial x_1}{\partial w_2} = \dfrac{3y}{8\sqrt{w_1 w_2}}$, $\dfrac{\partial x_2}{\partial w_1} = \dfrac{3y}{8\sqrt{w_1 w_2}}$, $\dfrac{\partial x_2}{\partial w_2} = -\dfrac{3y}{8} \dfrac{\sqrt{w_1}}{w_2^{3/2}}$.</p>
+<p>(c) The off-diagonal entries are equal, so the matrix is symmetric. If $c$ is twice continuously differentiable, Shephard's lemma gives $\partial x_i / \partial w_j = \partial^2 c / \partial w_j \partial w_i$, and equality of mixed partials requires symmetry.</p>
+<p>(d) Write $S = \dfrac{3y}{8\sqrt{w_1 w_2}} \begin{pmatrix} -w_2/w_1 &amp; 1 \\ 1 &amp; -w_1/w_2 \end{pmatrix}$. For any $z$,</p>
+<div class="math-block" tabindex="0">$$z^\top S z = -\frac{3y}{8\sqrt{w_1 w_2}} \left(\sqrt{\tfrac{w_2}{w_1}} z_1 - \sqrt{\tfrac{w_1}{w_2}} z_2\right)^2 \le 0.$$</div>
+<p>(e) $w \cdot x = \tfrac{3y}{4}\sqrt{w_1 w_2} + \tfrac{3y}{4}\sqrt{w_1 w_2} = \tfrac{3y}{2}\sqrt{w_1 w_2}$, which is strictly increasing in $y$.</p>
+<p>(f) All conditions hold: degree-zero homogeneity, symmetry, negative semidefiniteness, and $w \cdot x$ strictly increasing in $y$. By Theorem 3.6 these demands can be generated by cost-minimizing behavior.</p></div></div>
+
+<div class="block block-ps"><div class="block-head"><span class="tag tag-ps">Assignment / Problem Set</span> <span class="block-title">Problem Set 3, Problem 4 (due October 15, 2026)</span></div><div class="block-question"><p class="part-label">Question</p><p><strong>Problem 4.</strong> A competitive firm has short-run total cost $STC(y) = y^3 - 4y^2 + 8y + 24$, $y \ge 0$. The fixed cost is 24. (a) Find total variable cost, marginal cost, and average variable cost. (b) Find the shutdown price $p_{SD} = \min_{y &gt; 0} AVC(y)$. (c) Suppose $p = 8$. Find all positive outputs with $p = MC(y)$. (d) Determine which candidate, if any, maximizes short-run profit. Compare with shutdown. (e) Suppose instead that $\pi(p, w) = \dfrac{p^2}{12 w}$, with $p, w &gt; 0$. Use Hotelling's lemma to derive output supply and input demand. (f) Verify that these are homogeneous of degree zero in $(p, w)$.</p></div><div class="solution"><p class="solution-label"><span class="tag tag-solution">Solution</span></p><p>(a) $TVC = y^3 - 4y^2 + 8y$, $MC = 3y^2 - 8y + 8$, and $AVC = y^2 - 4y + 8$.</p>
+<p>(b) $AVC'(y) = 2y - 4 = 0$ gives $y = 2$, so $p_{SD} = AVC(2) = 4$.</p>
+<p>(c) $8 = 3y^2 - 8y + 8$ gives $y(3y - 8) = 0$, so the positive solution is $y^* = \tfrac{8}{3}$.</p>
+<p>(d) $\pi''(y) = -(6y - 8)$. At $y = \tfrac{8}{3}$, $\pi'' = -8 &lt; 0$, so it is a local maximum. Profit from producing is $\pi(\tfrac{8}{3}) = \tfrac{576}{27} - \tfrac{968}{27} = -\tfrac{392}{27}$. Shutting down gives $\pi(0) = -24$. Since $-\tfrac{392}{27} &gt; -24$, the firm produces $y^* = \tfrac{8}{3}$. This matches $p = 8 &gt; 4 = p_{SD}$.</p>
+<p>(e) $y(p, w) = \dfrac{\partial \pi}{\partial p} = \dfrac{p}{6w}$, and $x(p, w) = -\dfrac{\partial \pi}{\partial w} = \dfrac{p^2}{12 w^2}$.</p>
+<p>(f) $y(tp, tw) = \dfrac{tp}{6tw} = y(p, w)$ and $x(tp, tw) = \dfrac{t^2 p^2}{12 t^2 w^2} = x(p, w)$.</p></div></div>
+<h2 id="9-quick-review">9. Quick review</h2>
+<ul><li><strong>Competitive profit maximization:</strong> $p f_i(x^*) = w_i$ for each input. Output is chosen where $p = MC$.</li><li><strong>Profit function:</strong> homogeneous of degree one and convex in $(p, w)$. Hotelling: $\partial \pi / \partial p = y$, and $-\partial \pi / \partial w_i = x_i$.</li><li><strong>Short run:</strong> fixed inputs are not chosen but their cost is still paid.</li><li><strong>Shutdown:</strong> produce only if $p \ge AVC(y)$. The shutdown price is $p_{SD} = \min AVC$.</li><li><strong>Common mistake:</strong> shutting down because profit is negative. Compare with $-TFC$ instead.</li></ul><nav class="pager" aria-label="Previous and next topic"><a class="prev" href="12-theory-of-firm-2-cost.html"><span class="small">&larr; Previous</span><br>Theory of the firm 2: Cost minimization, cost functions and duality</a><a class="all" href="../index.html#topics">Back to topic list</a><a class="next" href="14-partial-equilibrium-1-competitive-markets.html"><span class="small">Next &rarr;</span><br>Partial equilibrium 1: Competitive markets and short- and long-run equilibrium</a></nav></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../index.html">Back to course home</a> &middot; <a href="../index.html#topics">Back to topic list</a></p>
+    <p class="small">Built from ECON 6013 (Fall 2026, Dr. Minhae Kim) course files. Study aid only; the lecture notes, exams and problem sets are the official sources.</p>
+  </div>
+</footer>
+</body>
+</html>
